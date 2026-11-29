@@ -1,7 +1,7 @@
 {
-    "version":  "0.14.2",
-    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.14.2.apk",
-    "notes":  "0.14.2 (Build 96): UNO Kartenreihen; Vier gewinnt 3D-Rematch und Siegesanimation; Heisse Kartoffel Bot-Tempo; Zahlen-Duell Normal/Schnell/Instant; Emoji Quiz Tempo-Punkte; Freundschaftsanfragen, Schnelltippen und Online-Einstellungen verbessert. Testupdate.",
-    "versionCode":  96,
-    "sha256":  "05cdc458141ac7953d61e700e24bea33521a6626a433e4174a6427abfcfe4cfd"
+    "version":  "0.14.3",
+    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.14.3.apk",
+    "notes":  "Minigames Together 0.14.3: Stabilitaetsupdate mit Smartphone-Hochformat, Tablet-Unterstuetzung fuer beide Ausrichtungen, Android-Kompatibilitaet und optimierten Animationen. Bestehende Spiele und Spielregeln bleiben erhalten.",
+    "versionCode":  97,
+    "sha256":  "2ca5b9a24196af78cf3f57a5604ee11033260c1d7c9709857ca59b573e6c9497"
 }
