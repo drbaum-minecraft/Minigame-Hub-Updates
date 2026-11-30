@@ -1,7 +1,7 @@
 {
-    "versionCode":  99,
-    "versionName":  "0.15.1",
-    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.15.1.apk",
-    "sha256":  "7db04a27945d0a307b47b4216f7036a19dd9de0ef11eecf794a721685538299d",
-    "notes":  "Minigames Together 0.15.1 (Build 99): Domino als 19. Minigame mit 2D- und echtem 3D-Spielfeld, Kamerasteuerung, Designs, Bots sowie lokalem und Online-Multiplayer. Weitere Verbesserungen am Spielmodus-Menue und an Heisse Kartoffel. Physische Geraetetests stehen noch aus."
+    "versionCode":  100,
+    "versionName":  "0.15.2",
+    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.15.2.apk",
+    "sha256":  "339f3feb5cf6c1248e43ef8fc260406388d03837de3ee88c51e7a6875870f16f",
+    "notes":  "Domino-Qualitaetsupdate: direkt aneinanderliegende Steine, stabile 2D- und 3D-Platzierung, neue Kamerasteuerung, sichtbarer Nachziehstapel, 7/6/5 Startsteine, verbesserte Ergebnisanzeige und Online-Revanche."
 }
