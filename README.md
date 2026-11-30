@@ -1,6 +1,6 @@
 # Minigames Together - Android Updates
 
-Latest signed APK: [Minigames-Together-v0.16.0.apk](https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.16.0.apk)
+Latest signed APK: [Minigames-Together-v0.16.3.apk](https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.16.3.apk)
 
 - [Current signed APK manifest](latest.json)
 - [Older Android client manifest](version.json)

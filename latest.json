@@ -1,7 +1,7 @@
 {
-    "versionCode":  102,
-    "versionName":  "0.16.0",
-    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.16.0.apk",
-    "sha256":  "2e0b7f4a6937c15ae6f328e8f236f3acaf4800ebb8cefac41a1ee1c5f6bb2bfe",
-    "notes":  "Testupdate 0.16.0 (Build 102): zentrale Spielregeln, Partie-Einstellungen, Teilnehmer und Bots; Entscheidungsspiele in neun Minispielen, Online-Variantenabstimmung fuer Memory und Wortspiele, erweiterte Revanchen. Schere, Stein, Papier ist jetzt ein Entscheidungsspiel. 520 Android- und 18 Backend-Tests bestanden. Online-Mehrgeraetetest, weitere Menue-Migration, Uebersetzungen und interaktive 3D-Vorschauen noch offen. Keine stabile Store-Freigabe."
+    "versionCode":  105,
+    "versionName":  "0.16.3",
+    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.16.3.apk",
+    "sha256":  "cbed966a4143d78f8d5304e0b8cf4dab8e8689046b49da0d8ce182767b0a51ef",
+    "notes":  "Testupdate 0.16.3 (Build 105): Domino mit fester, grosser Holzplatte in echtem 2D und 3D, ohne graue Gegner- oder Vorratsstapel und ohne redundante Tischbeschriftungen. Stabile Kameraperspektive beim Legen, kompakter Kettenverlauf, manuelles Zoomen bleibt erhalten. Tic Tac Toe mit ueberarbeiteter visueller Spielanleitung und Fragezeichen-Buch. 525 Unit-Tests, 18 Backend-Tests und vier Emulator-Tests bestanden. Physische Geraete und getrennte Online-Netze noch nicht fuer diesen Build abgenommen."
 }
