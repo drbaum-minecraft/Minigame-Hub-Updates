@@ -1,7 +1,7 @@
 {
-    "version":  "0.18.0",
-    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.18.0.apk",
-    "notes":  "Neu: Leiterspiel in 2D mit 100 Feldern, acht Leitern und acht Schlangen. 2-6 Teilnehmer lokal, bis zu fuenf Bots und Online-Duell. Faire Wuerfel, animierte Zuege, Spielanleitung und Designs. Smartphone-, Tablet- und Online-Tests bestanden.",
-    "versionCode":  108,
-    "sha256":  "813d82053a372efb43f8154f399127969e46318ce7f79ad06f9835df7142fc1a"
+    "version":  "0.18.1",
+    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.18.1.apk",
+    "notes":  "Leiterspiel jetzt in echtem 3D: raeumliche Schlangen und Leitern, beleuchtete Figuren, animierter Wuerfel, Klettern, Rutschen, Siegespartikel und passende Sounds. Freie Kamera und jederzeit Wechsel zu 2D. Smartphone-, Tablet- und Online-Tests bestanden.",
+    "versionCode":  109,
+    "sha256":  "ae979bc18a709736d1d661e62a6cec8c439c5abf66728ce7d4352a7392849aee"
 }
