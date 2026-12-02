@@ -1,7 +1,7 @@
 {
-    "versionCode":  105,
-    "versionName":  "0.16.3",
-    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.16.3.apk",
-    "sha256":  "cbed966a4143d78f8d5304e0b8cf4dab8e8689046b49da0d8ce182767b0a51ef",
-    "notes":  "Testupdate 0.16.3 (Build 105): Domino mit fester, grosser Holzplatte in echtem 2D und 3D, ohne graue Gegner- oder Vorratsstapel und ohne redundante Tischbeschriftungen. Stabile Kameraperspektive beim Legen, kompakter Kettenverlauf, manuelles Zoomen bleibt erhalten. Tic Tac Toe mit ueberarbeiteter visueller Spielanleitung und Fragezeichen-Buch. 525 Unit-Tests, 18 Backend-Tests und vier Emulator-Tests bestanden. Physische Geraete und getrennte Online-Netze noch nicht fuer diesen Build abgenommen."
+    "versionCode":  106,
+    "versionName":  "0.17.0",
+    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.17.0.apk",
+    "sha256":  "637c613d947ac07aad712756b7c74a65c081e28b50f0935678ef17e46fb88753",
+    "notes":  "Neu: Dame in 2D mit lokalem Spiel, drei Bot-Stufen und Online-Multiplayer. Animierte Anleitung, Brett- und Steindesigns, Speicherung und Revanche. Touch-Steuerung fuer Smartphones und Tablets verbessert."
 }
