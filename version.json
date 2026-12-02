@@ -1,7 +1,7 @@
 {
-    "version":  "0.18.2",
-    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.18.2.apk",
-    "notes":  "Einheitliche 2D/3D-Einstellungen und Kamera neben dem Zahnrad. Leiterspiel mit Farbauswahl, passenden Startplaetzen, verbessertem 3D-Klettern, Schluckanimation der Schlangen und bewegtem Wuerfel. 543 Unit-Tests und sechs Emulator-Testfaelle bestanden.",
-    "versionCode":  110,
-    "sha256":  "9007881dd550d5420d54cee13fc90225f91781d2938be733a9f208fcf2b0c39e"
+    "version":  "0.18.3",
+    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.18.3.apk",
+    "notes":  "Leiterspiel: uebersichtlicheres Brett, langsamere Animationen, feste Kamera und farbige Profile am Start. Neuer optionaler Clover-Bot. Provisorische Designs entfernt, Ludo-Neon erhalten. 545 Unit-Tests bestanden.",
+    "versionCode":  111,
+    "sha256":  "2c387cab4a21c918f184a9b4c009d0b8892871f7414b414a9590a751268a320c"
 }
