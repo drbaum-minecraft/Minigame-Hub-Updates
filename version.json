@@ -1,7 +1,7 @@
 {
-    "version":  "0.17.0",
-    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.17.0.apk",
-    "notes":  "Neu: Dame in 2D mit lokalem Spiel, drei Bot-Stufen und Online-Multiplayer. Animierte Anleitung, Brett- und Steindesigns, Speicherung und Revanche. Touch-Steuerung fuer Smartphones und Tablets verbessert.",
-    "versionCode":  106,
-    "sha256":  "637c613d947ac07aad712756b7c74a65c081e28b50f0935678ef17e46fb88753"
+    "version":  "0.17.1",
+    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.17.1.apk",
+    "notes":  "Dame jetzt in echtem 3D: Holzbrett, beleuchtete Steine, freie Kamera und Animationen fuer Aufbau, Auswahl, Zuege, Schlaege, Befoerderungen und Siege. Wechsel zwischen 2D und 3D ohne Neustart. Smartphone-, Tablet- und Online-Tests bestanden.",
+    "versionCode":  107,
+    "sha256":  "a3dffa9f4e152787e828485a0d63ea641a3e0b316c2bbbcba35a3115921dd0f3"
 }
