@@ -1,7 +1,7 @@
 {
-    "versionCode":  113,
-    "versionName":  "0.19.0",
-    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.19.0.apk",
-    "sha256":  "90fbc8b1d27f99181b4eb3c7c03b8cc2c7d9a4476f14fb78b0782443514bd8f0",
-    "notes":  "Game Show: 200 Fragen, 15 Gewinnstufen, drei Joker, Solo ohne Zeitlimit sowie lokaler und Online-Mehrspielermodus mit einstellbarer Antwortzeit."
+    "versionCode":  114,
+    "versionName":  "0.19.1",
+    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.19.1.apk",
+    "sha256":  "c2477d0a099eac64132d29bf8b7bbb5418003e5f515c71980aa2c7e0b3e12f30",
+    "notes":  "Leiterspiel: synchronisierte Online-Zuege; Ludo-Regeln und Startspieler in Dame und Memory korrigiert. Game Show: gemeinsames Online-Quiz mit automatischer Auswertung. Stadt Land Fluss: erweiterter Wortschatz und verbesserte Bewertung."
 }
