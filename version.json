@@ -1,7 +1,7 @@
 {
-    "version":  "0.18.4",
-    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.18.4.apk",
-    "notes":  "Dame: groesseres Tablet-Brett, kompakte Profile, sichtbarer Schlagzwang, leichterer mittlerer Bot und verbesserte 3D-Animationen. Deutsche Texte korrigiert. Update-Abfrage ueber drei GitHub-Pfade. 548 Unit-Tests und acht Emulator-Tests bestanden.",
-    "versionCode":  112,
-    "sha256":  "520081437ffcc23c0b7467447fbb06fee31176246b66382f03bca5e91507fbcd"
+    "version":  "0.19.0",
+    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.19.0.apk",
+    "notes":  "Game Show: 200 Fragen, 15 Gewinnstufen, drei Joker, Solo ohne Zeitlimit sowie lokaler und Online-Mehrspielermodus mit einstellbarer Antwortzeit.",
+    "versionCode":  113,
+    "sha256":  "90fbc8b1d27f99181b4eb3c7c03b8cc2c7d9a4476f14fb78b0782443514bd8f0"
 }
