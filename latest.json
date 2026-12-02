@@ -1,7 +1,7 @@
 {
-    "versionCode":  107,
-    "versionName":  "0.17.1",
-    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.17.1.apk",
-    "sha256":  "a3dffa9f4e152787e828485a0d63ea641a3e0b316c2bbbcba35a3115921dd0f3",
-    "notes":  "Dame jetzt in echtem 3D: Holzbrett, beleuchtete Steine, freie Kamera und Animationen fuer Aufbau, Auswahl, Zuege, Schlaege, Befoerderungen und Siege. Wechsel zwischen 2D und 3D ohne Neustart. Smartphone-, Tablet- und Online-Tests bestanden."
+    "versionCode":  108,
+    "versionName":  "0.18.0",
+    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.18.0.apk",
+    "sha256":  "813d82053a372efb43f8154f399127969e46318ce7f79ad06f9835df7142fc1a",
+    "notes":  "Neu: Leiterspiel in 2D mit 100 Feldern, acht Leitern und acht Schlangen. 2-6 Teilnehmer lokal, bis zu fuenf Bots und Online-Duell. Faire Wuerfel, animierte Zuege, Spielanleitung und Designs. Smartphone-, Tablet- und Online-Tests bestanden."
 }
