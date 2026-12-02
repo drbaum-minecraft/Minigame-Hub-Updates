@@ -1,0 +1,1750 @@
+[
+  {
+    "version": "0.19.2",
+    "build": 115,
+    "date": "2026-12-02",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "neues Update-Fenster mit Versionssprung, Build-Nummern und kompakten Changelogs"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Verbesserungen: Update-Log mit dokumentierten historischen Versionen und automatischer Update-Pruefung ausserhalb von Partien und Lobbys"
+      },
+      {
+        "category": "Design",
+        "text": "kompakte Lobby, Spielauswahl mit blauen Rahmen und ueberarbeitete Spielsymbole"
+      },
+      {
+        "category": "Online",
+        "text": "Online: angehefteter Bereit-Button, automatischer Countdown und gesperrte Offline-Spiele bei aktiver Lobby"
+      },
+      {
+        "category": "Animationen",
+        "text": "Animationen: neue Zufallsauswahl nach Spielmodus und Spieleranzahl"
+      },
+      {
+        "category": "Online",
+        "text": "Online: Zufallsspiel wird beim Start ausgelost. Weiterhin maximal zwei echte Online-Spieler"
+      }
+    ]
+  },
+  {
+    "version": "0.19.1",
+    "build": 114,
+    "date": "2026-12-02",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Online",
+        "text": "Leiterspiel: Zuganimationen synchronisiert"
+      },
+      {
+        "category": "Spielregeln",
+        "text": "Ludo, Dame und Memory korrigiert"
+      },
+      {
+        "category": "Online",
+        "text": "Game Show: gemeinsames Quiz"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Stadt Land Fluss: Wortschatz und Bewertung"
+      }
+    ]
+  },
+  {
+    "version": "0.19.0",
+    "build": 113,
+    "date": "2026-12-02",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Neues Spiel",
+        "text": "Game Show"
+      },
+      {
+        "category": "Spielmodi",
+        "text": "Solo, Lokal und Online"
+      },
+      {
+        "category": "Animationen",
+        "text": "Antworten und Joker"
+      }
+    ]
+  },
+  {
+    "version": "0.18.4",
+    "build": 112,
+    "date": "2026-12-02",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "Dame: Brett und Spielsteine"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Dame: Bots und Schlaganimationen"
+      },
+      {
+        "category": "Bugfixes",
+        "text": "Update-Erkennung und Anleitungen"
+      }
+    ]
+  },
+  {
+    "version": "0.18.3",
+    "build": 111,
+    "date": "2026-12-02",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "Leiterspiel: neues Brett"
+      },
+      {
+        "category": "Neuer Bot",
+        "text": "Clover"
+      },
+      {
+        "category": "Animationen",
+        "text": "Leiterspiel: Wurf und Bewegung"
+      }
+    ]
+  },
+  {
+    "version": "0.18.2",
+    "build": 110,
+    "date": "2026-12-02",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "Einheitliche 2D-/3D-Einstellungen"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Kamera und Spielerauswahl"
+      },
+      {
+        "category": "Animationen",
+        "text": "Leiterspiel: Schlangen und Leitern"
+      }
+    ]
+  },
+  {
+    "version": "0.18.1",
+    "build": 109,
+    "date": "2026-12-02",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "Leiterspiel in 3D"
+      },
+      {
+        "category": "Animationen",
+        "text": "Würfel, Figuren und Schlangen"
+      }
+    ]
+  },
+  {
+    "version": "0.18.0",
+    "build": 108,
+    "date": "2026-12-02",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Neues Spiel",
+        "text": "Leiterspiel"
+      },
+      {
+        "category": "Spielmodi",
+        "text": "Lokal, Bots und Online"
+      }
+    ]
+  },
+  {
+    "version": "0.17.1",
+    "build": 107,
+    "date": "2026-12-02",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "Dame in 3D"
+      },
+      {
+        "category": "Animationen",
+        "text": "Züge, Schläge und Beförderung"
+      }
+    ]
+  },
+  {
+    "version": "0.17.0",
+    "build": 106,
+    "date": "2026-12-02",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Neues Spiel",
+        "text": "Dame"
+      },
+      {
+        "category": "Spielmodi",
+        "text": "Lokal, Bots und Online"
+      }
+    ]
+  },
+  {
+    "version": "0.16.3",
+    "build": 105,
+    "date": "2026-11-30",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "Domino: Holzbrett und Kettenlayout"
+      },
+      {
+        "category": "Anleitungen",
+        "text": "Tic Tac Toe"
+      }
+    ]
+  },
+  {
+    "version": "0.16.0",
+    "build": 102,
+    "date": "2026-11-30",
+    "internal": true,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Partie-Einstellungen und Startentscheidungen"
+      },
+      {
+        "category": "Online",
+        "text": "Startphase und Abstimmung"
+      }
+    ]
+  },
+  {
+    "version": "0.16.0",
+    "build": 101,
+    "date": "2026-11-30",
+    "internal": true,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Partie-Einstellungen und Startentscheidungen"
+      },
+      {
+        "category": "Online",
+        "text": "Startphase und Abstimmung"
+      }
+    ]
+  },
+  {
+    "version": "0.15.2",
+    "build": 100,
+    "date": "2026-11-30",
+    "internal": true,
+    "changes": [
+      {
+        "category": "Spielregeln",
+        "text": "Domino: Startverteilung und Anlegen"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Kamera und Vorschau"
+      },
+      {
+        "category": "Online",
+        "text": "Revanche"
+      }
+    ]
+  },
+  {
+    "version": "0.15.1",
+    "build": 99,
+    "date": "2026-11-30",
+    "internal": true,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "Domino in 3D"
+      },
+      {
+        "category": "Animationen",
+        "text": "Domino: Spielzüge"
+      }
+    ]
+  },
+  {
+    "version": "0.15.0",
+    "build": 98,
+    "date": "2026-11-30",
+    "internal": true,
+    "changes": [
+      {
+        "category": "Neues Spiel",
+        "text": "Domino"
+      },
+      {
+        "category": "Spielmodi",
+        "text": "Lokal, Bots und Online"
+      }
+    ]
+  },
+  {
+    "version": "0.14.3",
+    "build": 97,
+    "date": "2026-11-29",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Bugfixes",
+        "text": "Layout, Memory, UNO und Stadt Land Fluss"
+      }
+    ]
+  },
+  {
+    "version": "0.14.2",
+    "build": 96,
+    "date": "2026-11-28",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "UNO: Kartenreihen"
+      },
+      {
+        "category": "Bugfixes",
+        "text": "Vier gewinnt"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Heiße Kartoffel, Zahlen Duell und Emoji Quiz"
+      }
+    ]
+  },
+  {
+    "version": "0.14.1",
+    "build": 95,
+    "date": "2026-11-28",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Ping Pong: kontrollierter Geschwindigkeitsanstieg und gleichartige Touch-Steuerung für …"
+      },
+      {
+        "category": "Online",
+        "text": "Galgenmaennchen: Singleplayer, Lokal und Online statt Bot-Modus, Profilmarkierungen an …"
+      },
+      {
+        "category": "Online",
+        "text": "Spielübergreifende Inhaltsrotation mit gespeichertem Verlauf und gemeinsamer Online-Auswahl nach …"
+      }
+    ]
+  },
+  {
+    "version": "0.14.0",
+    "build": 94,
+    "date": "2026-11-27",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "UNO: neutrale Handkarten, dezenter Nachziehstapel-Hinweis, neues Icon, …"
+      },
+      {
+        "category": "Design",
+        "text": "Gemeinsamer EGL-Lebenszyklus für alle fünf 3D-Spiele, stabile schnelle Ausrichtungswechsel und …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Galgenmaennchen: Kategorieauswahl, direkte Wortversuche, Folgenmodus, kompakte Tastatur, neue …"
+      }
+    ]
+  },
+  {
+    "version": "0.13.0",
+    "build": 82,
+    "date": "2026-11-26",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "Schiffe versenken: Platzierungsvorschau mit Bestaetigen und Verwerfen, einzelne Schiffe drehen, …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Memory: individuelle Normal-/Pro-Bot-Portraets auch im Teamspiel"
+      },
+      {
+        "category": "Online",
+        "text": "Einheitlicher Designbereich für alle Spiele, temporaere Level-100-Freischaltung ohne Verlust …"
+      }
+    ]
+  },
+  {
+    "version": "0.12.0",
+    "build": 81,
+    "date": "2026-11-26",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Bugfixes",
+        "text": "Mensch aergere dich nicht: Startfeldpflicht endet, sobald alle Figuren draussen sind"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Memory: Modus- und Brettsymbole, getrennte Bot-/Lokal-Konfiguration, individuelle …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Responsive Ergebnis- und Aufgeben-Dialoge mit Lobby und Rematch, rote Aufgeben-Aktion"
+      }
+    ]
+  },
+  {
+    "version": "0.11.0",
+    "build": 80,
+    "date": "2026-11-25",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "Memory: Mini (16 Karten), Normal (32), Gross (36), XL (40)"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Heisse Kartoffel: kompakte Arena, fünf Hitzestufen, Wurf- und Verbrennungsanimationen, verkohlte …"
+      },
+      {
+        "category": "Online",
+        "text": "Online: Tic Tac Toe mit Zugzeitlimit, Ludo und Hangman mit konfigurierbaren Bots"
+      }
+    ]
+  },
+  {
+    "version": "0.10.9",
+    "build": 79,
+    "date": "2026-11-25",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Wahr oder Falsch: lokales Duell mit Geräteweitergabe, Profilwechsel und verdeckten Antworten"
+      },
+      {
+        "category": "Design",
+        "text": "Neun neue Vektor-Icons für den Spielekatalog"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Ludo: Sprunganimation über besetzte Laufbahnfelder, kein Überspringen im Zielhaus, …"
+      }
+    ]
+  },
+  {
+    "version": "0.10.8",
+    "build": 78,
+    "date": "2026-11-25",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "Ludo: leiserer Würfelsound, echte 3D-Würfelanimation mit Spruengen, Schatten und …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Mittiger Würfelknopf nur beim eigenen Zug, dezentes Eckleuchten in Spielerfarbe, Statuszeile …"
+      },
+      {
+        "category": "Bugfixes",
+        "text": "Spielerreihenfolge im Uhrzeigersinn"
+      }
+    ]
+  },
+  {
+    "version": "0.10.7",
+    "build": 77,
+    "date": "2026-11-25",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Direkte WebRTC-Verbindungen bleiben bevorzugt"
+      },
+      {
+        "category": "Bugfixes",
+        "text": "Allgemeine Verbindungsfehlermeldung ohne Anbieter- oder Tarifdetails"
+      }
+    ]
+  },
+  {
+    "version": "0.10.6",
+    "build": 76,
+    "date": "2026-11-25",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Ludo: Siegerfiguren leuchten, springen mit 360-Grad-Backflip und landen auf ihren …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "13 eigene Soundeffekte für Würfeln, Sechs, Schritte, Einsetzen, Landen, Ziel, Schlagen, …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Soundereignisse aus bestaetigten Spielrevisionen"
+      }
+    ]
+  },
+  {
+    "version": "0.10.5",
+    "build": 75,
+    "date": "2026-11-25",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Mensch aergere dich nicht: vollstaendig sichtbares responsives Brett, Profile in den Farbbereichen, …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Individuelle Normal-/Pro-Bots, fairer Würfel in der Brettmitte und farbabhaengige Zugreihenfolge"
+      },
+      {
+        "category": "Design",
+        "text": "Echtes OpenGL-3D-Brett mit modellierten Figuren, Spawn-, Einsetz-, Zieh- und Schlaganimationen"
+      }
+    ]
+  },
+  {
+    "version": "0.10.4",
+    "build": 74,
+    "date": "2026-11-25",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Multiplayer: stabilere Gast-ID, erneute Signalisierung nach Netzwechsel, ICE- und …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Metered Open Relay vorbereitet: serverseitige Zugangsdaten, App Check, automatische Rotation"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "WICHTIG: Oeffentlicher TURN-Dienst noch NICHT aktiviert"
+      }
+    ]
+  },
+  {
+    "version": "0.10.3",
+    "build": 73,
+    "date": "2026-11-25",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Schnelltippen: 2693 Woerter, Buchstabensalat: 1343 Woerter (Deutsch und Englisch)"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Wahr oder Falsch: 150 Fragen"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Persistente Inhaltsrotation für Wahr oder Falsch, Emoji Quiz und Galgenmaennchen"
+      }
+    ]
+  },
+  {
+    "version": "0.10.2",
+    "build": 72,
+    "date": "2026-11-25",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "in 0.10.3 enthalten"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Farb Rausch: wechselnde Schriftfarben-/Wortfragen, wechselnde Antwortpositionen, …"
+      },
+      {
+        "category": "Online",
+        "text": "Abwaertskompatibler Modus für alte Online-Clients"
+      }
+    ]
+  },
+  {
+    "version": "0.10.1",
+    "build": 71,
+    "date": "2026-11-25",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Schnelltippen: eigenes Bot-Tempo für kurze und mittlere Woerter, begrenzter Aufholbonus ohne …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Fünf individuelle Bot-Portraets und farbige Schwierigkeitsauswahl"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Galgenmaennchen: kuerzerer Bodenstrich, einmaliger Tipp bei letztem Fehlversuch (nie der letzte …"
+      }
+    ]
+  },
+  {
+    "version": "0.10.0",
+    "build": 70,
+    "date": "2026-11-24",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Gemeinsame Ergebnisaktionen und erneute Bot-Schwierigkeitswahl beim Rematch"
+      },
+      {
+        "category": "Design",
+        "text": "Spieleinstellungen mit Sound, Lautstaerke und 2D/3D-Umschaltung bei unterstuetzten Spielen"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Memory: vollstaendiges responsives Brett, Karten-Startauslosung und kompakte …"
+      }
+    ]
+  },
+  {
+    "version": "0.9.11-rbeta.16",
+    "build": 67,
+    "date": "2026-11-23",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "3D-Memory, Ping Pong Balancing & Layout"
+      },
+      {
+        "category": "Bugfixes",
+        "text": "Memory: Die Auswahl 3D startet wieder die vorhandene echte OpenGL-ES-3D-Tafel mit …"
+      },
+      {
+        "category": "Bugfixes",
+        "text": "Memory: TextureView/GPU-Start darf 8,5 Sekunden zum ersten Bild benoetigen"
+      }
+    ]
+  },
+  {
+    "version": "0.9.11-rbeta.15",
+    "build": 66,
+    "date": "2026-11-23",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "App-Name Minigames Together"
+      },
+      {
+        "category": "Design",
+        "text": "Vollstaendiges sichtbares Rebranding: Minigame Hub heisst jetzt Minigames Together"
+      },
+      {
+        "category": "Online",
+        "text": "Neues Motto für die App: gemeinsam spielen - solo, lokal oder online"
+      }
+    ]
+  },
+  {
+    "version": "0.9.11-rbeta.14",
+    "build": 65,
+    "date": "2026-11-23",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Drei neue Bot-Modi"
+      },
+      {
+        "category": "Online",
+        "text": "Spielmodus-Auswahl: Schiffe versenken, Stadt Land Fluss und Mensch aergere dich nicht jetzt direkt …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Schiffe versenken: vollstaendiger Offline-Bot auf dem originalen 10x10-Schlachtfeld und mit …"
+      }
+    ]
+  },
+  {
+    "version": "0.9.11-rbeta.13",
+    "build": 64,
+    "date": "2026-11-21",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Theme-Controller Ladeanimation"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Neue wiederverwendbare Compose-Ladeanzeige: Material-Gamepad dreht sich weich von 0 auf 180 Grad und zurueck, GPU-Layer …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Kurze Vorgange unter 180 Millisekunden zeigen keine Animation"
+      }
+    ]
+  },
+  {
+    "version": "0.9.11-rbeta.12",
+    "build": 63,
+    "date": "2026-11-21",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Freunde-Menü und lokale Spielprofile"
+      },
+      {
+        "category": "Online",
+        "text": "Freunde-Tab neu: Online-Freunde als erstes, ohne eigene Profilkarte"
+      },
+      {
+        "category": "Design",
+        "text": "Lokale Spieler: eigene Profile mit Profilbild und Name über Plus erstellen"
+      }
+    ]
+  },
+  {
+    "version": "0.9.11-rbeta.11",
+    "build": 62,
+    "date": "2026-11-20",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Automatische Firebase-Diagnose"
+      }
+    ]
+  },
+  {
+    "version": "0.9.11-rbeta.10",
+    "build": 61,
+    "date": "2026-11-20",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Spielmodi, Pong, Schiffe versenken"
+      },
+      {
+        "category": "Online",
+        "text": "Neues zweistufiges Spielmodus-Menü: Spiel-Icon und Titel oben, grosse Auswahlkarten für Singleplayer/Lokal und …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Ping Pong: bestehende gleichzeitige Zweifinger-Steuerung für linke und rechte …"
+      }
+    ]
+  },
+  {
+    "version": "0.9.11-rbeta.9",
+    "build": 60,
+    "date": "2026-11-20",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Schiffe versenken 3D und Platzierung"
+      },
+      {
+        "category": "Design",
+        "text": "Schiffe versenken: neuer echter OpenGL-ES-2"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Schiffe aufstellen: mit der Mitte antippen statt die Startzelle erraten"
+      }
+    ]
+  },
+  {
+    "version": "0.9.11-rbeta.8",
+    "build": 59,
+    "date": "2026-11-20",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Vier-gewinnt-Siegerdialog-Fix"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Siegerkugel: perspektivisch projizierte, rotierende Kugelstruktur mit Tiefenschattierung, …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Gewinnerprofil erscheint nach der Drehung zentriert direkt auf der Kugel statt darunter"
+      }
+    ]
+  },
+  {
+    "version": "0.9.11-rbeta.7",
+    "build": 58,
+    "date": "2026-11-20",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Spielansicht 2D/3D, Vier gewinnt, Endscreen"
+      },
+      {
+        "category": "Design",
+        "text": "Vier gewinnt: freie 2D/3D-Umschaltung pro Spiel gespeichert, OpenGL-Spielsteine im Gitter …"
+      },
+      {
+        "category": "Design",
+        "text": "Memory: 2D/3D umschaltbar, mit lokal gespeichertem Modus und begrenztem GPU-Fallback …"
+      }
+    ]
+  },
+  {
+    "version": "0.9.11-rbeta.6",
+    "build": 57,
+    "date": "2026-11-18",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Profilbild-Redesign und Google-Wiederherstellung"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Sieben kostenlose Avatare (Fuchs, Katze, Eule, Panda, Krone, Stern, Geist) als neue native, …"
+      },
+      {
+        "category": "Online",
+        "text": "Profil-Abzeichen verwenden eine größere zentrierte Zeichnung innerhalb des vorhandenen runden …"
+      }
+    ]
+  },
+  {
+    "version": "0.9.11-rbeta.5",
+    "build": 56,
+    "date": "2026-11-18",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Ping Pong online und mobile UX"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Das bisherige 2D-Spiel Tischtennis heißt überall Ping Pong"
+      },
+      {
+        "category": "Online",
+        "text": "Ping Pong Online: 2 verbundene Spieler mit je einem Schläger"
+      }
+    ]
+  },
+  {
+    "version": "0.9.11-rbeta.4",
+    "build": 55,
+    "date": "2026-11-18",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Echtes 3D-Vier-gewinnt"
+      },
+      {
+        "category": "Online",
+        "text": "Vier gewinnt: eigenes echtes OpenGL-ES-2"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Einwurf von oben mit beschleunigtem Fall, kleinem Aufprall-Federn und kurzen, selbst erzeugten …"
+      }
+    ]
+  },
+  {
+    "version": "0.9.11-rbeta.3",
+    "build": 54,
+    "date": "2026-11-18",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Lobby, Spielwahl und Ready-Start"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Multiplayer-Tab: zum Einstieg nur Lobby erstellen oder einer Lobby per Code beitreten, ohne …"
+      },
+      {
+        "category": "Online",
+        "text": "Startseite: nach Spielauswahl Wahl zwischen Singleplayer/Lokal (bestehendes Setup gegen Bot …"
+      }
+    ]
+  },
+  {
+    "version": "0.9.11-rbeta.2",
+    "build": 53,
+    "date": "2026-11-18",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Namensschutz und Tablet-Performance"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Bereits bestehende gesperrte Namen werden wie zuvor zur einmaligen sofortigen Korrektur aufgefordert"
+      },
+      {
+        "category": "Design",
+        "text": "Startseite: Spielkacheln verwenden die bisherige Glas-Tonung ohne aufwaendige Kopie der …"
+      }
+    ]
+  },
+  {
+    "version": "0.9.11-rbeta.1",
+    "build": 52,
+    "date": "2026-11-18",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Neues XO-App-Icon"
+      },
+      {
+        "category": "Design",
+        "text": "Neues selbst am PC gerendertes 2D-Würfelgesicht als Android-App-Icon eingebaut: blaues …"
+      },
+      {
+        "category": "Design",
+        "text": "Sechs vorhandene Theme-Farben (Standard, Winter, Sommer, Halloween, Weihnachten, RGB) mit passenden …"
+      }
+    ]
+  },
+  {
+    "version": "0.8.0-beta.6",
+    "build": 51,
+    "date": "2026-11-18",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Zahlen Duell und Galgenmännchen"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Zahlen Duell: doppelte große Überschrift entfernt, oben lebende Spieleranzahl"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Zahlen Duell: Spieler und Profile links, kompakter Zugverlauf mit Profilen und +Betrag rechts …"
+      }
+    ]
+  },
+  {
+    "version": "0.8.0-beta.5",
+    "build": 50,
+    "date": "2026-11-18",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Memory, Tic Tac Toe und Zahlen Raten"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Tic Tac Toe: Im lokalen Bot-Modus und im P2P-Match werden X/O und der Startspieler beim …"
+      },
+      {
+        "category": "Design",
+        "text": "Memory: 3D-Karten an den markierten 4x5-Tischfeldern ausgerichtet"
+      }
+    ]
+  },
+  {
+    "version": "0.8.0-beta.4",
+    "build": 49,
+    "date": "2026-11-18",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Diagnose und Stabilitaetsfixes"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Mensch aergere dich nicht, Tischtennis und Schnelltippen: Matchstatistik und Sieg-XP wieder …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Weiterhin Entwickler-Beta, nicht als stabil freigegeben"
+      }
+    ]
+  },
+  {
+    "version": "0.8.0-beta.3",
+    "build": null,
+    "date": "2026-11-17",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Emergency startup crash hotfix"
+      },
+      {
+        "category": "Bugfixes",
+        "text": "Includes all fixes from 0"
+      }
+    ]
+  },
+  {
+    "version": "0.8.0-beta.2",
+    "build": null,
+    "date": "2026-11-17",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Namens-Fix, Multiplayer und Tablet"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Kontonamen: freiwillige Namensaenderung alle 24 Stunden statt 30 Tagen"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Erzwungene Korrektur eines gesperrten Bestandsnamens ohne Wartefrist, auch bei alter oder fehlender …"
+      }
+    ]
+  },
+  {
+    "version": "0.8.0-beta.1",
+    "build": null,
+    "date": "2026-11-17",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Drei neue Minispiele, Entwickler-Beta"
+      },
+      {
+        "category": "Online",
+        "text": "Mensch aergere dich nicht: 2-4 Farben mit jeweils vier Spielfiguren, Würfeln, gueltigen Zügen, Schlagen …"
+      },
+      {
+        "category": "Online",
+        "text": "Tischtennis: Fluessiges 2D-Duell mit Touch-Steuerung, bewegungsabhaengiger Ballphysik, …"
+      }
+    ]
+  },
+  {
+    "version": "0.7.0-beta.1",
+    "build": null,
+    "date": "2026-11-16",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Drei neue Minispiele, Entwickler-Beta"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Farb Rausch: Vier absichtlich wechselnde Schriftfarben, 5/10/20/30 Runden, schnelle richtige …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Heisse Kartoffel: 3-8 Spieler, zufaelliger geheimer Verbrennungstimer, Weitergeben zwischen …"
+      }
+    ]
+  },
+  {
+    "version": "0.6.0-beta.5",
+    "build": null,
+    "date": "2026-11-16",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Fünf neue Minispiele, Entwickler-Beta"
+      },
+      {
+        "category": "Online",
+        "text": "Buchstabensalat: Deutsch/Englisch, drei Wort- und Bot-Stufen, zwei Wortverteilungen und …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Wahr oder Falsch: 50 gemischte Aussagen mit Erklaerungen, 15 Sekunden pro Frage, 5/10/15/20/30 …"
+      }
+    ]
+  },
+  {
+    "version": "0.6.0-beta.4",
+    "build": null,
+    "date": "2026-11-16",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Buchstabensalat / Word Race"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Neues Wortrennen: durcheinandergewuerfelte Woerter richtig eingeben, ein Punkt je richtigem Wort, …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Drei Schwierigkeitsstufen für die Woerter (Leicht, Mittel, Schwer), getrennt drei Bot-Stufen mit …"
+      }
+    ]
+  },
+  {
+    "version": "0.6.0-beta.3",
+    "build": null,
+    "date": "2026-11-15",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Zahlen Duell / Number Duel"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Neues 2D-Mehrspieler-Spiel Zahlen Duell mit 2 bis 9"
+      },
+      {
+        "category": "Online",
+        "text": "Der Host legt die maximale Teilnehmerzahl fest"
+      }
+    ]
+  },
+  {
+    "version": "0.6.0-beta.2",
+    "build": null,
+    "date": "2026-11-15",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Zahlen Raten / Guess the Number"
+      },
+      {
+        "category": "Online",
+        "text": "Neues spielbares 2D-Spiel Zahlen Raten mit festem Standardbereich 1 bis 100, lokal zu zweit, drei …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Beide Spieler wählen geheim eine eigene Zahl, danach läuft ein schnelles Zahlen-Stopp-Duell von 1 …"
+      }
+    ]
+  },
+  {
+    "version": "0.6.0-beta.1",
+    "build": null,
+    "date": "2026-11-15",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Entwickler-Test: Freunde und Siege"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Versionssprung von rc21 auf 0"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Blockierte Spieler können im Freunde-Menü angezeigt und wieder entsperrt werden"
+      }
+    ]
+  },
+  {
+    "version": "0.5.0.19-rc21",
+    "build": null,
+    "date": "2026-11-15",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Entwickler-Preview: Online & Freunde"
+      },
+      {
+        "category": "Online",
+        "text": "TESTBUILD: Memory-P2P-Beitritt korrigiert und Vier gewinnt im Online-Lobbyangebot mit …"
+      },
+      {
+        "category": "Online",
+        "text": "Best of 3 und 5 lokal und online: zuerst 3 bzw"
+      }
+    ]
+  },
+  {
+    "version": "0.5.0.18-rc20",
+    "build": null,
+    "date": "2026-11-15",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Vier gewinnt 2D und Best-of-Korrektur"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Neues voll spielbares Vier gewinnt: Standardbrett 7 × 6, 42 Felder, echte Schwerkraft, rote und blaue Steine, …"
+      },
+      {
+        "category": "Bugfixes",
+        "text": "Drei Bot-Stufen Leicht/Mittel/Schwer: Leicht macht oefter Fehler, Mittel erkennt Chancen und blockiert viele …"
+      }
+    ]
+  },
+  {
+    "version": "0.5.0.17-rc19",
+    "build": null,
+    "date": "2026-11-15",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Eigene Sounds für alle Minigames"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "13 eigens synthetisierte, offline gespeicherte und bewusst kurze Effekte: Lobby-Klick, Tab-Wechsel, …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Schere Stein Papier: leise Hand-Auswahl, authentischer Schneideeffekt für Schere gegen Papier, …"
+      }
+    ]
+  },
+  {
+    "version": "0.5.0.16-rc18",
+    "build": null,
+    "date": "2026-11-15",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Memory: neue Tierkarten"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Alle zehn unklaren Platzhalter-Tiergesichter durch einheitliche, farbige Illustrationen mit gut …"
+      },
+      {
+        "category": "Design",
+        "text": "Kartenfronten im echten 3D jetzt hochaufgeloest mit zartem Farbhalo, sauberer Kartenumrandung und …"
+      }
+    ]
+  },
+  {
+    "version": "0.5.0.15-rc17",
+    "build": null,
+    "date": "2026-11-15",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Memory Normal-Bot-Balance"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Den zu starken Memory-Bot auf Stufe Normal neu balanciert: Eine Karte bekommt nur bei der ersten …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Normal merkt sich einzelne Karten mit 48 % Erst-Erkennung, vergisst gelegentlich bereits bekannte …"
+      }
+    ]
+  },
+  {
+    "version": "0.5.0.14-rc16",
+    "build": null,
+    "date": "2026-11-15",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Memory 3D-Kaltstart-Fix"
+      },
+      {
+        "category": "Bugfixes",
+        "text": "Den Android-3D-Lifecycle korrigiert: Das 3D-Brett erscheint direkt bei der ersten Memory-Oeffnung, ohne die App im …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Die transparente, separat über Compose liegende GLSurfaceView durch eine transparente TextureView …"
+      }
+    ]
+  },
+  {
+    "version": "0.5.0.13-rc15",
+    "build": null,
+    "date": "2026-11-15",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Memory echtes 3D mit Karten-Einlegeanimation"
+      },
+      {
+        "category": "Design",
+        "text": "Bisheriges Memory-Kartenraster durch echte OpenGL-ES-2"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Karten haben jetzt sichtbare Dicke, Seitenkanten, getrennte Tier-Vorderseiten und Kartenruecken …"
+      }
+    ]
+  },
+  {
+    "version": "0.5.0.12-rc14",
+    "build": null,
+    "date": "2026-11-15",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Memory Standard, zwei Bots und Online-Zufall"
+      },
+      {
+        "category": "Design",
+        "text": "Memory neu spielbar mit zehn Tier-Kartenpaaren (20 Karten in vier Spalten und fünf Reihen) auf …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Starter wird vor jedem neuen Memory-Match fair 50/50 gewaehlt"
+      }
+    ]
+  },
+  {
+    "version": "0.5.0.11-rc13",
+    "build": null,
+    "date": "2026-11-15",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "RPS-Reset-Bugfix & Spielstandschutz"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Jedes laufende Offline-Best-of-Match wird im vorhandenen lokalen Profil sicher gespeichert"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Speicherung wird vor XP- und Sieg-Callbacks abgeschlossen"
+      }
+    ]
+  },
+  {
+    "version": "0.5.0.10-rc12",
+    "build": null,
+    "date": "2026-11-15",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Schere Stein Papier: Bot, Figuren und Duelle"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Doppelten Spieltitel in der lokalen Spielansicht entfernt"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Bot heisst jetzt nur noch Bot"
+      }
+    ]
+  },
+  {
+    "version": "0.5.0.9-rc11",
+    "build": null,
+    "date": "2026-11-15",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Tic Tac Toe, Aufgaben, eigenes Spielerprofil"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Tic Tac Toe zeigt bei Best of 1/3/5 genau 1/3/5 animierte Siegpunkte, die Mehrheitsregel 1/2/3 …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Gewinnlinie verwendet nun die Siegerfigur-Farbe: X rot, O blau"
+      }
+    ]
+  },
+  {
+    "version": "0.5.0.8-rc10",
+    "build": null,
+    "date": "2026-11-15",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Faire Bots, Startauslosung und Zufall"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Tic Tac Toe: Leicht blockt ungefaehr 30 Prozent, Mittel 70 Prozent und Schwer 99 Prozent"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Alle drei Bots spielen abwechslungsreicher"
+      }
+    ]
+  },
+  {
+    "version": "0.5.0.7-rc9",
+    "build": null,
+    "date": "2026-11-14",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Tic-Tac-Toe-Layout für kleine Handys"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Matchansicht: doppelten Tic-Tac-Toe-Titel unter der vorhandenen Navigation entfernt"
+      },
+      {
+        "category": "Online",
+        "text": "Ein responsives, gemeinsam genutztes Tic-Tac-Toe-Spielerboard für lokales und Online-Spiel mit …"
+      }
+    ]
+  },
+  {
+    "version": "0.5.0.6-rc8",
+    "build": null,
+    "date": "2026-11-14",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Tic Tac Toe, Spiellevel, Belohnungspfade"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Tic Tac Toe: Standard X rot, O blau, Profile mit Rollen und pulsierender aktiver Spielerseite"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Figuren erscheinen animiert, bei drei in einer Reihe wird die Gewinnlinie animiert gezeichnet"
+      }
+    ]
+  },
+  {
+    "version": "0.5.0.5-rc7",
+    "build": null,
+    "date": "2026-11-14",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Download-Popup und Statussymbol"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Das Update-Popup klappt beim Start des Downloads animiert zum Download-Symbol oben rechts neben dem …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Fortschrittsring im Symbol, Punkt nach erfolgreicher Pruefung und Installation erst nach Antippen"
+      }
+    ]
+  },
+  {
+    "version": "0.5.0.4-rc6",
+    "build": null,
+    "date": "2026-11-14",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Theme-Wechsel und kompakte Displays"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Theme-Auswahl wechselt die Farben sofort, ohne dabei Launcher-Komponenten im Vordergrund …"
+      },
+      {
+        "category": "Design",
+        "text": "App-Icon-Aktualisierung wird bis zum Verlassen der App vorgemerkt"
+      }
+    ]
+  },
+  {
+    "version": "0.5.0.3-rc5",
+    "build": null,
+    "date": "2026-11-14",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Google-Profil und zwei Spiele"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Nur noch Tic Tac Toe und Schere-Stein-Papier in der Spielauswahl"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Google-Profilname und Google-Profilbild lokal sichtbar, ohne private Daten im Freundesprofil zu …"
+      }
+    ]
+  },
+  {
+    "version": "0.5.0.2-rc4",
+    "build": null,
+    "date": "2026-11-14",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "robuster In-App-Download"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Google-Kontoauswahl aus rc3 enthalten"
+      }
+    ]
+  },
+  {
+    "version": "0.5.0-rc2",
+    "build": null,
+    "date": "2026-11-14",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Google-Anmeldefehler behoben, weiterhin Testversion"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Expliziter Google-Button nutzt die von Google empfohlene GetSignInWithGoogleOption"
+      },
+      {
+        "category": "Bugfixes",
+        "text": "Bei fehlenden Anmeldedaten alternative Kontoauswahl und konkrete Fehlerhinweise"
+      }
+    ]
+  },
+  {
+    "version": "0.5.0-rc1",
+    "build": null,
+    "date": "2026-11-14",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Testversion, kein stabiles Update"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Eigenes Kontoprofil und Gastprofil jetzt auch lokal sauber getrennt"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Gast-XP werden nicht ohne explizite Zustimmung einem Account gutgeschrieben"
+      }
+    ]
+  },
+  {
+    "version": "0.4.4",
+    "build": null,
+    "date": "2026-11-14",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Erststart-Auswahl zwischen Account-Informationen und lokalem Gastmodus"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Account-Vorschau zeigt eigene Benutzernamen, individuelle Profile, Freunde und Cloud-XP als …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Neue zufaellige, stabile Gast-UUID pro Installation und sechsstelliger Gastname statt Gast01"
+      }
+    ]
+  },
+  {
+    "version": "0.4.3",
+    "build": null,
+    "date": "2026-11-14",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Bugfixes",
+        "text": "Behebt den WebRTC-Lobbyfehler, bei dem der Vermittlungsdienst nach separaten ICE-Nachrichten die …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Offer/Answer enthalten nun gebuendelte ICE-Kandidaten, statt vieler separater …"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Der Host und der Gast konnten im automatisierten Android-End-to-End-Test direkt verbinden und eine …"
+      }
+    ]
+  },
+  {
+    "version": "0.4.2",
+    "build": null,
+    "date": "2026-11-14",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Lobby erstellen und Lobby beitreten ohne manuelle Serveradresse"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Automatische Vermittlung über den öffentlichen PeerJS-Cloud-Dienst mit zufaelligem Lobbycode"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Direkte WebRTC-Spielverbindung für Tic Tac Toe und Schere-Stein-Papier"
+      }
+    ]
+  },
+  {
+    "version": "0.4.1",
+    "build": null,
+    "date": "2026-11-13",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Zweites Spiel: Schere, Stein, Papier mit eigener Android-Oberflaeche"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Zufallsbot mit genau einer Stufe und lokale Pass-and-Play-Duelle mit verdeckter erster Auswahl"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Best of 1, 3 und 5, korrektes Unentschieden ohne Siegpunkte"
+      }
+    ]
+  },
+  {
+    "version": "0.4.0",
+    "build": null,
+    "date": "2026-11-13",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Online",
+        "text": "Neue Online-Lobby für Tic Tac Toe mit zufaelligen achtstelligen Lobbycodes"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Zweiter Android-Spieler kann per Code beitreten, volle Lobbys werden abgewiesen"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "WebRTC-Datenkanal für verschluesselte direkte Spielzuege zwischen den Geräten"
+      }
+    ]
+  },
+  {
+    "version": "0.3.10",
+    "build": null,
+    "date": "2026-11-13",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Verbindliche Projektregeln für Codex, Gemini und weitere Mitarbeitende in AGENTS"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Keine Emojis in Benutzeroberflaeche und Projektdateien"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "In-App-Updater verwendet die zentrale latest"
+      }
+    ]
+  },
+  {
+    "version": "0.3.0",
+    "build": null,
+    "date": "2026-11-13",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "Kompaktes Hauptmenü nach dem früheren Webdesign: Ein Spiel mit Icon und Titel"
+      },
+      {
+        "category": "Design",
+        "text": "Spielwechsel per „Spiel ändern“ mit Suchfeld, anpassbarem Raster und Spiel-Icons"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Nutzername rechts oben, keine breite Gast-/Level-Karte im Hauptmenü"
+      }
+    ]
+  },
+  {
+    "version": "0.2.0",
+    "build": null,
+    "date": "2026-11-12",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Neue kompakte Spieleübersicht als Hauptmenü mit sechs Kacheln"
+      },
+      {
+        "category": "Design",
+        "text": "Maßgeschneiderte Vektor-Spielicons: Tic Tac Toe, Vier gewinnt,"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Spielauswahl führt zu separatem Modus-Menü statt direkt ins Spiel"
+      }
+    ]
+  },
+  {
+    "version": "0.1.0",
+    "build": null,
+    "date": "2026-11-12",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Android-Grundstruktur mit Jetpack Compose"
+      },
+      {
+        "category": "Design",
+        "text": "Offline Tic Tac Toe mit drei Bot-Stufen, XP, Leveln und Designs"
+      }
+    ]
+  }
+]

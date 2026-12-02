@@ -1,7 +1,7 @@
 {
-    "versionCode":  114,
-    "versionName":  "0.19.1",
-    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.19.1.apk",
-    "sha256":  "c2477d0a099eac64132d29bf8b7bbb5418003e5f515c71980aa2c7e0b3e12f30",
-    "notes":  "Leiterspiel: synchronisierte Online-Zuege; Ludo-Regeln und Startspieler in Dame und Memory korrigiert. Game Show: gemeinsames Online-Quiz mit automatischer Auswertung. Stadt Land Fluss: erweiterter Wortschatz und verbesserte Bewertung."
+    "versionCode":  115,
+    "versionName":  "0.19.2",
+    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.19.2.apk",
+    "sha256":  "9e439bb58c546cfae4588f4101b51727b2e792a49c73d62bf81ffd2c4e764bd3",
+    "notes":  "Neues Update-Fenster und Update-Log. Kompakte Lobby mit Countdown, direkter Spielauswahl und neuen Icons. Neue Zufallsauswahl nach Spielmodus und Spieleranzahl."
 }
