@@ -1,7 +1,7 @@
 {
-    "version":  "0.18.3",
-    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.18.3.apk",
-    "notes":  "Leiterspiel: uebersichtlicheres Brett, langsamere Animationen, feste Kamera und farbige Profile am Start. Neuer optionaler Clover-Bot. Provisorische Designs entfernt, Ludo-Neon erhalten. 545 Unit-Tests bestanden.",
-    "versionCode":  111,
-    "sha256":  "2c387cab4a21c918f184a9b4c009d0b8892871f7414b414a9590a751268a320c"
+    "version":  "0.18.4",
+    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.18.4.apk",
+    "notes":  "Dame: groesseres Tablet-Brett, kompakte Profile, sichtbarer Schlagzwang, leichterer mittlerer Bot und verbesserte 3D-Animationen. Deutsche Texte korrigiert. Update-Abfrage ueber drei GitHub-Pfade. 548 Unit-Tests und acht Emulator-Tests bestanden.",
+    "versionCode":  112,
+    "sha256":  "520081437ffcc23c0b7467447fbb06fee31176246b66382f03bca5e91507fbcd"
 }
