@@ -1,5 +1,33 @@
 [
   {
+    "version": "0.23.1",
+    "build": 120,
+    "date": "2026-12-03",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Online",
+        "text": "Ping Pong: schnellerer Ball mit anhaltender Beschleunigung, neu abgestimmte Bots und optionaler Multi-Modus mit bis zu drei Baellen in Bot-, lokalen und..."
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Ping Pong: kurze, einheitliche Kontaktgeraeusche und getrennte Wandkontakte"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Code Knacker: 19 Level mit Ziffern 0 bis 9, numerischer Tastatureingabe, Tresor-Drehregler ab Level 10, Levelauswahl und neuen Kombinationen bei Wiederholung"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Code Knacker: aufgeraeumte Oberflaeche, eindeutige Ergebnisaktionen und passende Soundeffekte"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Mensch aergere dich nicht: besser hoerbare Wuerfel- und Figurengeraeusche sowie kuerzere Soundsperren"
+      }
+    ]
+  },
+  {
     "version": "0.23.0",
     "build": 119,
     "date": "2026-12-03",

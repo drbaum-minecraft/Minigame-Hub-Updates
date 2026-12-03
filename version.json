@@ -1,7 +1,7 @@
 {
-    "version":  "0.23.0",
-    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.23.0.apk",
-    "notes":  "Code Knacker mit 4, 6 oder 8 Ziffern, Tic Tac Toe 5 x 5, optimiertes Farb Battle, neue Schiffe-versenken-Sounds, 3D- und Kamera-Verbesserungen.",
-    "versionCode":  119,
-    "sha256":  "ec758936d3d52054f62fd10cdeb8c8425e744b530c123f923db603b373f44440"
+    "version":  "0.23.1",
+    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.23.1.apk",
+    "notes":  "Ping Pong: schnellerer Ball, Multi-Modus und Sound-Fixes. Code Knacker: 19 Level, Zahlentastatur und Tresor-Drehregler. Mensch aergere dich nicht: deutlichere Sounds.",
+    "versionCode":  120,
+    "sha256":  "1b56a30a36288efafe5257bcfb08911a2a8dfadfd2ea2dc281635e6a75fe3d4f"
 }
