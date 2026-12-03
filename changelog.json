@@ -1,5 +1,37 @@
 [
   {
+    "version": "0.24.0",
+    "build": 121,
+    "date": "2026-12-03",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Neues Spiel",
+        "text": "Color Games mit Color Blind, Color Sequence, Color Bomb und Color Rush ersetzt Farb Battle im Spielekatalog"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "20 Singleplayer-Level mit gespeichertem Kampagnenfortschritt und interaktiven Tutorials"
+      },
+      {
+        "category": "Online",
+        "text": "Bot- und lokale Duelle sowie Online-Partien mit Best of 3 oder 5 und gemischter Spielauswahl"
+      },
+      {
+        "category": "Online",
+        "text": "Online: hostseitige Spielregeln, synchronisierte Runden, Wiederverbindung und Revanchen"
+      },
+      {
+        "category": "Animationen",
+        "text": "Neue Farbfolgen-Toene, Animationen, Pause im Offline-Modus und anpassbare Spielfelder"
+      },
+      {
+        "category": "Online",
+        "text": "Spiel-XP und Lobby-XP fuer Bot- und Online-Siege sowie Integration in die Zufallsspielauswahl"
+      }
+    ]
+  },
+  {
     "version": "0.23.1",
     "build": 120,
     "date": "2026-12-03",

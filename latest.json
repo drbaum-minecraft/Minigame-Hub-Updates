@@ -1,7 +1,7 @@
 {
-    "versionCode":  120,
-    "versionName":  "0.23.1",
-    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.23.1.apk",
-    "sha256":  "1b56a30a36288efafe5257bcfb08911a2a8dfadfd2ea2dc281635e6a75fe3d4f",
-    "notes":  "Ping Pong: schnellerer Ball, Multi-Modus und Sound-Fixes. Code Knacker: 19 Level, Zahlentastatur und Tresor-Drehregler. Mensch aergere dich nicht: deutlichere Sounds."
+    "versionCode":  121,
+    "versionName":  "0.24.0",
+    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.24.0.apk",
+    "sha256":  "493d32d17dee498a22f35464126d85f49ed5c6f8c76f2c37dfc687b70889220a",
+    "notes":  "Color Games: vier Farbspiele, 20 Singleplayer-Level, interaktive Tutorials sowie Bot-, Lokal- und Online-Duelle im Best of 3 oder 5. Neue Animationen, Farbfolgen-Toene und Fortschrittsspeicherung."
 }
