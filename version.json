@@ -1,7 +1,7 @@
 {
-    "version":  "0.20.0",
-    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.20.0.apk",
-    "notes":  "Grosses Soundupdate: 99 lizenzierte Soundeffekte, 875 deutsche Sprachclips fuer Game Show und UNO, 75 Prozent Standardlautstaerke, getrennte Audioregler und verbesserte Audio-Synchronisierung.",
-    "versionCode":  116,
-    "sha256":  "ae67499d6fc8bd19aca576f7ad4aff09d02f97492c0a91bb1d4fc039e91ddc60"
+    "version":  "0.21.0",
+    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.21.0.apk",
+    "notes":  "Neues Spiel: Farb Battle in 2D gegen drei Bots. Neue Spielkategorien, Zeit- und Spielerangaben. Game Show: neue Ansagen, Highscore, Joker und zwei Mehrspielermodi. Domino: manuelles Anlegen und bessere Kamera. Schiffe versenken: neue Icons. Verbesserte Spieleinstellungen und Wuerfelgeraeusche.",
+    "versionCode":  117,
+    "sha256":  "0a9d180d648eba166c4094f5e0fd2357749681700522ea598d5bce87fdfead64"
 }

@@ -1,5 +1,45 @@
 [
   {
+    "version": "0.21.0",
+    "build": 117,
+    "date": "2026-12-03",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Neues Spiel",
+        "text": "Farb Battle ersetzt Farb Rausch im Katalog. Vier Farbteams, Basen, Farbboxen und vier Truppenstufen in 2D gegen drei Bots"
+      },
+      {
+        "category": "Design",
+        "text": "fünf Spielkategorien, Zeitangaben und Teilnehmerzahl auf den Spielkarten"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Game Show: neue Begrüßungen, nacheinander vorgelesene Antworten, Stummschalten und Überspringen"
+      },
+      {
+        "category": "Animationen",
+        "text": "Game Show: Solo-Highscore, Joker-Symbole, Bestätigungsdialoge und spannendere Auflösungsanimationen"
+      },
+      {
+        "category": "Online",
+        "text": "Online: Game Show mit Klassisch- und Punkte-Modus, gemeinsamer Auflösung oder Platzierungen"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Domino: nähere Kamera, leuchtende Anlegestellen und manuelle Platzierung in 2D und 3D"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Schiffe versenken: kompaktere Steuerung mit Symbolen"
+      },
+      {
+        "category": "Bugfixes",
+        "text": "Bugfixes: spielspezifische Audio-Einstellungen und lautere Standard-Würfelgeräusche"
+      }
+    ]
+  },
+  {
     "version": "0.20.0",
     "build": 116,
     "date": "2026-12-03",
