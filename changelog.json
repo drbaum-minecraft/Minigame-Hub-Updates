@@ -1,5 +1,37 @@
 [
   {
+    "version": "0.20.0",
+    "build": 116,
+    "date": "2026-12-03",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "komplett neues klassisches Soundpaket mit 99 lizenzierten Effekten"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Verbesserungen: individuelle Spielgeraeusche, echte Wuerfel- und Spielsteinaufnahmen sowie Soundvarianten"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Game Show: deutsche Offline-Sprecherstimme mit 200 Fragen und optional vorgelesenen Antworten"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "UNO: neue deutsche Sprachansagen fuer Kartenaktionen"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Verbesserungen: 75 % Standardlautstaerke, getrennte Audioregler, Klangtests und Musikabsenkung"
+      },
+      {
+        "category": "Online",
+        "text": "Online: Audio-Synchronisierung und Schutz vor wiederholten Soundereignissen"
+      }
+    ]
+  },
+  {
     "version": "0.19.2",
     "build": 115,
     "date": "2026-12-02",

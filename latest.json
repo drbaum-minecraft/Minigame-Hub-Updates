@@ -1,7 +1,7 @@
 {
-    "versionCode":  115,
-    "versionName":  "0.19.2",
-    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.19.2.apk",
-    "sha256":  "9e439bb58c546cfae4588f4101b51727b2e792a49c73d62bf81ffd2c4e764bd3",
-    "notes":  "Neues Update-Fenster und Update-Log. Kompakte Lobby mit Countdown, direkter Spielauswahl und neuen Icons. Neue Zufallsauswahl nach Spielmodus und Spieleranzahl."
+    "versionCode":  116,
+    "versionName":  "0.20.0",
+    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.20.0.apk",
+    "sha256":  "ae67499d6fc8bd19aca576f7ad4aff09d02f97492c0a91bb1d4fc039e91ddc60",
+    "notes":  "Grosses Soundupdate: 99 lizenzierte Soundeffekte, 875 deutsche Sprachclips fuer Game Show und UNO, 75 Prozent Standardlautstaerke, getrennte Audioregler und verbesserte Audio-Synchronisierung."
 }
