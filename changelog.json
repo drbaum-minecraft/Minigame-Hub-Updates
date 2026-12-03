@@ -1,5 +1,37 @@
 [
   {
+    "version": "0.23.0",
+    "build": 119,
+    "date": "2026-12-03",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Neues Spiel",
+        "text": "Code Knacker mit 4, 6 oder 8 Ziffern, Solo-Leveln, Bot, Lokal und Online"
+      },
+      {
+        "category": "Online",
+        "text": "Tic Tac Toe: optionales 5 x 5 Spielfeld mit eigener Bot-Logik und Online-Regeln"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Farb Battle: effizientere Einheiten- und Zielberechnung"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Schiffe versenken: verbesserte 3D-Darstellung, Koordinaten und neue Soundeffekte"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Dame und Domino: Anpassungen an 3D-Darstellung und Kamerasteuerung"
+      },
+      {
+        "category": "Online",
+        "text": "Verbesserungen: Kamera-Reset und Online-Kompatibilitaet fuer neue Spielmodi"
+      }
+    ]
+  },
+  {
     "version": "0.22.0",
     "build": 118,
     "date": "2026-12-03",
