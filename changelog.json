@@ -1,5 +1,33 @@
 [
   {
+    "version": "0.22.0",
+    "build": 118,
+    "date": "2026-12-03",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Spielregeln",
+        "text": "Dame: zwei unabhängige optionale Sonderregeln für Kettenschläge und freie Landefeldwahl."
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Dame: gemeinsame Schlaglogik für Bots, lokale und Online-Partien, inklusive gespeicherter Partien und Revanchen."
+      },
+      {
+        "category": "Animationen",
+        "text": "Dame: getrennte Zug- und Schlagmarkierungen, animierte Mehrfachschläge in 2D und 3D."
+      },
+      {
+        "category": "Spielanleitung",
+        "text": "Dame: zwei animierte Beispiele für die neuen optionalen Regeln."
+      },
+      {
+        "category": "Online",
+        "text": "Dame: Host-Regeln und Versionsprüfung für kompatible Online-Partien."
+      }
+    ]
+  },
+  {
     "version": "0.21.0",
     "build": 117,
     "date": "2026-12-03",
