@@ -1,7 +1,7 @@
 {
-    "version":  "0.24.0",
-    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.24.0.apk",
-    "notes":  "Color Games: vier Farbspiele, 20 Singleplayer-Level, interaktive Tutorials sowie Bot-, Lokal- und Online-Duelle im Best of 3 oder 5. Neue Animationen, Farbfolgen-Toene und Fortschrittsspeicherung.",
-    "versionCode":  121,
-    "sha256":  "493d32d17dee498a22f35464126d85f49ed5c6f8c76f2c37dfc687b70889220a"
+    "version":  "0.24.1",
+    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.24.1.apk",
+    "notes":  "Fehlerbehebungen fuer Memory, Multiplayer-Wiederverbindung, Game Show, Domino, Leiterspiel und Color Games. Verbesserte Spielfeldskalierung, Frosted Glass und Querformatlayouts. Neue Emulator-Regressionstests.",
+    "versionCode":  122,
+    "sha256":  "7d1e996be4968be086360fd3976d58113fea144a18bec7669752775100972485"
 }

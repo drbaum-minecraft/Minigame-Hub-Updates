@@ -1,5 +1,41 @@
 [
   {
+    "version": "0.24.1",
+    "build": 122,
+    "date": "2026-12-04",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Memory: Karten und Spielfeldkacheln in 2D und 3D aufeinander abgestimmt"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Multiplayer: Wiederverbindung nach Unterbrechungen und App-Wechseln verbessert"
+      },
+      {
+        "category": "Bugfixes",
+        "text": "Game Show: schnellere Antwortanzeige, feste Timer- und Sprecherposition, korrigierte Punkteanzeige"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Domino: Zoom in beide Richtungen und groesseres Spielfeld im Querformat"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Leiterspiel: Feldabstaende und anklickbarer Wuerfel mit Figurenkollisionen"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Color Games: einheitliche Farbpalette und verbessertes Color Rush Querformat"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Navigation: Glas-Effekt und Scrollbereiche verbessert"
+      }
+    ]
+  },
+  {
     "version": "0.24.0",
     "build": 121,
     "date": "2026-12-03",
