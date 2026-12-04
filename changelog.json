@@ -1,5 +1,33 @@
 [
   {
+    "version": "0.25.0",
+    "build": 124,
+    "date": "2026-12-04",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Color Blind: feste Zahlen-Farbpalette ohne alternative Farbkombinationen"
+      },
+      {
+        "category": "Online",
+        "text": "Color Rush: abgerundete Felder, animierte Spielfiguren und freie Wahl zwischen 5x5, 7x7 und 9x9 offline"
+      },
+      {
+        "category": "Animationen",
+        "text": "Color Bomb: zwei perspektivisch gezeichnete Farbkanonen, sichtbare Flugbahn und Trefferanimation, markierte Farbauswahl und neue eigene Sounds"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Vier Gewinnt: drei Kugel-, Brett- und Umgebungsdesigns mit echtem 3D-Holzfach als Standard"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Spinnenereignis mit 20 Prozent Rundenchance und separater Jumpscare-Testschaltflaeche (5 Sekunden)"
+      }
+    ]
+  },
+  {
     "version": "0.24.2",
     "build": 123,
     "date": "2026-12-04",

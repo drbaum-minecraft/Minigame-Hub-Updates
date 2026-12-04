@@ -1,7 +1,7 @@
 {
-    "version":  "0.24.2",
-    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.24.2.apk",
-    "notes":  "Ping Pong: einheitliches quadratisches Spielfeld auf Handy und Tablet, W/S- und Pfeiltastensteuerung. Verbesserte Entwicklertests in separater Entwickler-APK.",
-    "versionCode":  123,
-    "sha256":  "bba315d266fa15ca188bce0a454226b2c549eb50ef36faacf9f0d652583e608f"
+    "version":  "0.25.0",
+    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.25.0.apk",
+    "notes":  "Color Games: neues Rush-Design, Spielfeldgroessen und Farbkanonen. Vier Gewinnt: Kugel-, Brett- und Umgebungsdesigns, 3D-Holzfach und Spinnenereignis. Verbesserte Updates, Spielpausen und separate Entwicklertests.",
+    "versionCode":  124,
+    "sha256":  "3fbea7576601e05ce738132bd22dc22721ebb49f33ec1dbe0957e55daffa4f8d"
 }
