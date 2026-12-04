@@ -1,7 +1,7 @@
 {
-    "versionCode":  122,
-    "versionName":  "0.24.1",
-    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.24.1.apk",
-    "sha256":  "7d1e996be4968be086360fd3976d58113fea144a18bec7669752775100972485",
-    "notes":  "Fehlerbehebungen fuer Memory, Multiplayer-Wiederverbindung, Game Show, Domino, Leiterspiel und Color Games. Verbesserte Spielfeldskalierung, Frosted Glass und Querformatlayouts. Neue Emulator-Regressionstests."
+    "versionCode":  123,
+    "versionName":  "0.24.2",
+    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.24.2.apk",
+    "sha256":  "bba315d266fa15ca188bce0a454226b2c549eb50ef36faacf9f0d652583e608f",
+    "notes":  "Ping Pong: einheitliches quadratisches Spielfeld auf Handy und Tablet, W/S- und Pfeiltastensteuerung. Verbesserte Entwicklertests in separater Entwickler-APK."
 }

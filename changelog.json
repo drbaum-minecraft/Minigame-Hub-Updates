@@ -1,5 +1,29 @@
 [
   {
+    "version": "0.24.2",
+    "build": 123,
+    "date": "2026-12-04",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Ping Pong: einheitliches quadratisches Spielfeld in Hoch- und Querformat auf Handys und Tablets"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Ping Pong: W/S- und Pfeiltastensteuerung fuer den eigenen Schlaeger"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Entwicklerversion: dauerhafter lila Testbereich mit Icons, Schaltern und leerem Zustand"
+      },
+      {
+        "category": "Online",
+        "text": "Regressionstests fuer vier Displaygroessen, Tastatureingaben und Online-Testfreigabe"
+      }
+    ]
+  },
+  {
     "version": "0.24.1",
     "build": 122,
     "date": "2026-12-04",
