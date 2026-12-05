@@ -1,5 +1,33 @@
 [
   {
+    "version": "0.25.1",
+    "build": 125,
+    "date": "2026-12-05",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Vier Gewinnt: tieferes, groesseres 3D-Holzfach mit sichtbarer Rueckwand, Decke und Boden"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Vier Gewinnt: bewegliches, dreidimensionales Detail im Regal"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Zufallsauswahl: korrekte Profilbilder und Teilnehmernamen bei der Startentscheidung"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Spieleinstellungen: kompakter, aufklappbarer Audiobereich, kleinere Spielanleitung und Querformat-Anpassung"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Updates: verbesserte Kanal- und APK-Pruefung"
+      }
+    ]
+  },
+  {
     "version": "0.25.0",
     "build": 124,
     "date": "2026-12-04",
@@ -20,10 +48,6 @@
       {
         "category": "Verbesserungen",
         "text": "Vier Gewinnt: drei Kugel-, Brett- und Umgebungsdesigns mit echtem 3D-Holzfach als Standard"
-      },
-      {
-        "category": "Verbesserungen",
-        "text": "Spinnenereignis mit 20 Prozent Rundenchance und separater Jumpscare-Testschaltflaeche (5 Sekunden)"
       }
     ]
   },
@@ -40,14 +64,6 @@
       {
         "category": "Verbesserungen",
         "text": "Ping Pong: W/S- und Pfeiltastensteuerung fuer den eigenen Schlaeger"
-      },
-      {
-        "category": "Verbesserungen",
-        "text": "Entwicklerversion: dauerhafter lila Testbereich mit Icons, Schaltern und leerem Zustand"
-      },
-      {
-        "category": "Online",
-        "text": "Regressionstests fuer vier Displaygroessen, Tastatureingaben und Online-Testfreigabe"
       }
     ]
   },
@@ -492,90 +508,6 @@
       {
         "category": "Anleitungen",
         "text": "Tic Tac Toe"
-      }
-    ]
-  },
-  {
-    "version": "0.16.0",
-    "build": 102,
-    "date": "2026-11-30",
-    "internal": true,
-    "changes": [
-      {
-        "category": "Verbesserungen",
-        "text": "Partie-Einstellungen und Startentscheidungen"
-      },
-      {
-        "category": "Online",
-        "text": "Startphase und Abstimmung"
-      }
-    ]
-  },
-  {
-    "version": "0.16.0",
-    "build": 101,
-    "date": "2026-11-30",
-    "internal": true,
-    "changes": [
-      {
-        "category": "Verbesserungen",
-        "text": "Partie-Einstellungen und Startentscheidungen"
-      },
-      {
-        "category": "Online",
-        "text": "Startphase und Abstimmung"
-      }
-    ]
-  },
-  {
-    "version": "0.15.2",
-    "build": 100,
-    "date": "2026-11-30",
-    "internal": true,
-    "changes": [
-      {
-        "category": "Spielregeln",
-        "text": "Domino: Startverteilung und Anlegen"
-      },
-      {
-        "category": "Verbesserungen",
-        "text": "Kamera und Vorschau"
-      },
-      {
-        "category": "Online",
-        "text": "Revanche"
-      }
-    ]
-  },
-  {
-    "version": "0.15.1",
-    "build": 99,
-    "date": "2026-11-30",
-    "internal": true,
-    "changes": [
-      {
-        "category": "Design",
-        "text": "Domino in 3D"
-      },
-      {
-        "category": "Animationen",
-        "text": "Domino: Spielzüge"
-      }
-    ]
-  },
-  {
-    "version": "0.15.0",
-    "build": 98,
-    "date": "2026-11-30",
-    "internal": true,
-    "changes": [
-      {
-        "category": "Neues Spiel",
-        "text": "Domino"
-      },
-      {
-        "category": "Spielmodi",
-        "text": "Lokal, Bots und Online"
       }
     ]
   },
@@ -1272,10 +1204,6 @@
       {
         "category": "Verbesserungen",
         "text": "Mensch aergere dich nicht, Tischtennis und Schnelltippen: Matchstatistik und Sieg-XP wieder …"
-      },
-      {
-        "category": "Verbesserungen",
-        "text": "Weiterhin Entwickler-Beta, nicht als stabil freigegeben"
       }
     ]
   },
@@ -1322,10 +1250,6 @@
     "internal": false,
     "changes": [
       {
-        "category": "Verbesserungen",
-        "text": "Drei neue Minispiele, Entwickler-Beta"
-      },
-      {
         "category": "Online",
         "text": "Mensch aergere dich nicht: 2-4 Farben mit jeweils vier Spielfiguren, Würfeln, gueltigen Zügen, Schlagen …"
       },
@@ -1343,10 +1267,6 @@
     "changes": [
       {
         "category": "Verbesserungen",
-        "text": "Drei neue Minispiele, Entwickler-Beta"
-      },
-      {
-        "category": "Verbesserungen",
         "text": "Farb Rausch: Vier absichtlich wechselnde Schriftfarben, 5/10/20/30 Runden, schnelle richtige …"
       },
       {
@@ -1361,10 +1281,6 @@
     "date": "2026-11-16",
     "internal": false,
     "changes": [
-      {
-        "category": "Verbesserungen",
-        "text": "Fünf neue Minispiele, Entwickler-Beta"
-      },
       {
         "category": "Online",
         "text": "Buchstabensalat: Deutsch/Englisch, drei Wort- und Bot-Stufen, zwei Wortverteilungen und …"
@@ -1443,10 +1359,6 @@
     "changes": [
       {
         "category": "Verbesserungen",
-        "text": "Entwickler-Test: Freunde und Siege"
-      },
-      {
-        "category": "Verbesserungen",
         "text": "Versionssprung von rc21 auf 0"
       },
       {
@@ -1461,14 +1373,6 @@
     "date": "2026-11-15",
     "internal": false,
     "changes": [
-      {
-        "category": "Verbesserungen",
-        "text": "Entwickler-Preview: Online & Freunde"
-      },
-      {
-        "category": "Online",
-        "text": "TESTBUILD: Memory-P2P-Beitritt korrigiert und Vier gewinnt im Online-Lobbyangebot mit …"
-      },
       {
         "category": "Online",
         "text": "Best of 3 und 5 lokal und online: zuerst 3 bzw"
@@ -1819,10 +1723,6 @@
     "changes": [
       {
         "category": "Verbesserungen",
-        "text": "Google-Anmeldefehler behoben, weiterhin Testversion"
-      },
-      {
-        "category": "Verbesserungen",
         "text": "Expliziter Google-Button nutzt die von Google empfohlene GetSignInWithGoogleOption"
       },
       {
@@ -1837,10 +1737,6 @@
     "date": "2026-11-14",
     "internal": false,
     "changes": [
-      {
-        "category": "Verbesserungen",
-        "text": "Testversion, kein stabiles Update"
-      },
       {
         "category": "Verbesserungen",
         "text": "Eigenes Kontoprofil und Gastprofil jetzt auch lokal sauber getrennt"
@@ -1884,10 +1780,6 @@
       {
         "category": "Verbesserungen",
         "text": "Offer/Answer enthalten nun gebuendelte ICE-Kandidaten, statt vieler separater …"
-      },
-      {
-        "category": "Verbesserungen",
-        "text": "Der Host und der Gast konnten im automatisierten Android-End-to-End-Test direkt verbinden und eine …"
       }
     ]
   },

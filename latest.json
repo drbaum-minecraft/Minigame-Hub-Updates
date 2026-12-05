@@ -1,7 +1,7 @@
 {
-    "versionCode":  124,
-    "versionName":  "0.25.0",
-    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.25.0.apk",
-    "sha256":  "3fbea7576601e05ce738132bd22dc22721ebb49f33ec1dbe0957e55daffa4f8d",
-    "notes":  "Color Games: neues Rush-Design, Spielfeldgroessen und Farbkanonen. Vier Gewinnt: Kugel-, Brett- und Umgebungsdesigns, 3D-Holzfach und Spinnenereignis. Verbesserte Updates, Spielpausen und separate Entwicklertests."
+    "versionCode":  125,
+    "versionName":  "0.25.1",
+    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.25.1.apk",
+    "sha256":  "5ddbfbb4e13c6eefdcac617f739fc7dd1fec5db54f37945eee838c3e53c94695",
+    "notes":  "Vier Gewinnt: tieferes 3D-Holzfach und neue raeumliche Details. Korrekte Profilbilder bei der Startauswahl, kompaktere Spieleinstellungen und verbesserte Updates."
 }
