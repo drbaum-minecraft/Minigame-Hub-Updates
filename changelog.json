@@ -1,5 +1,37 @@
 [
   {
+    "version": "0.25.2",
+    "build": 126,
+    "date": "2026-12-05",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Animationen",
+        "text": "Vier Gewinnt: echte 3D-Gewinnanimation mit drehender Kugel, Profilbild und Podest"
+      },
+      {
+        "category": "Animationen",
+        "text": "Aufgeben: dezente Animation, kurzer Klang und freie Auswahl zwischen Lobby und Rematch"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Lokale und Bot-Partien lassen sich vor der ersten eigenen Spielaktion ohne Niederlage verlassen"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Spielkonfiguration: schlanke Tabs, kompakte XP-Leiste, Levelpfad-Icon und Spielanleitung mit Buchsymbol"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Spielmodi: blaue Auswahlfelder mit Icons und kurzen Erklaerungen"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Startentscheidung: Schere, Stein, Papier mit Symbolen und Ergebnisanzeige"
+      }
+    ]
+  },
+  {
     "version": "0.25.1",
     "build": 125,
     "date": "2026-12-05",

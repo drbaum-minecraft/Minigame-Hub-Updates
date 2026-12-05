@@ -1,7 +1,7 @@
 {
-    "versionCode":  125,
-    "versionName":  "0.25.1",
-    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.25.1.apk",
-    "sha256":  "5ddbfbb4e13c6eefdcac617f739fc7dd1fec5db54f37945eee838c3e53c94695",
-    "notes":  "Vier Gewinnt: tieferes 3D-Holzfach und neue raeumliche Details. Korrekte Profilbilder bei der Startauswahl, kompaktere Spieleinstellungen und verbesserte Updates."
+    "versionCode":  126,
+    "versionName":  "0.25.2",
+    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.25.2.apk",
+    "sha256":  "4689a18e4437c7f9d48079fefafd93b778224f25b9a387b48294557ad8d23a26",
+    "notes":  "Vier Gewinnt mit echter 3D-Gewinnanimation. Verbessertes Aufgeben, kompakte Spielkonfiguration und neue Animationen der Startentscheidung."
 }
