@@ -1,7 +1,7 @@
 {
-    "versionCode":  126,
-    "versionName":  "0.25.2",
-    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.25.2.apk",
-    "sha256":  "4689a18e4437c7f9d48079fefafd93b778224f25b9a387b48294557ad8d23a26",
-    "notes":  "Vier Gewinnt mit echter 3D-Gewinnanimation. Verbessertes Aufgeben, kompakte Spielkonfiguration und neue Animationen der Startentscheidung."
+    "versionCode":  127,
+    "versionName":  "0.25.3",
+    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.25.3.apk",
+    "sha256":  "1b4155277bbf54f8a8cc9f3f27191e340dc7993037df653d4a83b0ce909bc4db",
+    "notes":  "13 geplante Release-Spiele erhalten einen gruenen 1.0-Sticker auf der Startseite. Alle bisherigen Beta-Spiele bleiben spielbar."
 }
