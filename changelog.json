@@ -1,5 +1,33 @@
 [
   {
+    "version": "0.26.0",
+    "build": 128,
+    "date": "2026-12-08",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Shop mit Neon Pack und echten 3D-Vorschauen fuer Dame und Ludo. Kostenlos in der Beta ausprobierbar"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Postfach neben dem Profil: Freunde, Anfragen, Einladungen und lokale Spieler"
+      },
+      {
+        "category": "Design",
+        "text": "Neon-Dame mit leuchtendem Brett und hochwertigen 3D-Steinen"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Ludo als neuer Anzeigename, vorhandene Spielstaende bleiben erhalten"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Kostenlose Dame-Designs durch Spiel-XP und erweiterte Levelpfade fuer die 13 geplanten Release-Spiele"
+      }
+    ]
+  },
+  {
     "version": "0.25.3",
     "build": 127,
     "date": "2026-12-07",

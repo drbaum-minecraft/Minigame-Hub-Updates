@@ -1,7 +1,7 @@
 {
-    "versionCode":  127,
-    "versionName":  "0.25.3",
-    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.25.3.apk",
-    "sha256":  "1b4155277bbf54f8a8cc9f3f27191e340dc7993037df653d4a83b0ce909bc4db",
-    "notes":  "13 geplante Release-Spiele erhalten einen gruenen 1.0-Sticker auf der Startseite. Alle bisherigen Beta-Spiele bleiben spielbar."
+    "versionCode":  128,
+    "versionName":  "0.26.0",
+    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.26.0.apk",
+    "sha256":  "8015b1b94a49cf97a53012b22215785ddfd720b39daa1fa2405f6187ef60d9a8",
+    "notes":  "Neuer Shop mit Neon Pack fuer Dame und Ludo, Postfach fuer Freunde und Einladungen sowie erweiterte kostenlose Levelpfade."
 }
