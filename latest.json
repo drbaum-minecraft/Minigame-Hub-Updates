@@ -1,7 +1,7 @@
 {
-    "versionCode":  128,
-    "versionName":  "0.26.0",
-    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.26.0.apk",
-    "sha256":  "8015b1b94a49cf97a53012b22215785ddfd720b39daa1fa2405f6187ef60d9a8",
-    "notes":  "Neuer Shop mit Neon Pack fuer Dame und Ludo, Postfach fuer Freunde und Einladungen sowie erweiterte kostenlose Levelpfade."
+    "versionCode":  129,
+    "versionName":  "0.26.1",
+    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.26.1.apk",
+    "sha256":  "4951049c0725fc7b30b1b963cbd53cf4ab608a9a122a2b877589810dbc50c78e",
+    "notes":  "Einheitliche Designansicht fuer Dame und Ludo, Klassisch und Neon, grosse 3D-Vorschauen und neue abspielbare Neon-Animationen fuer Zug, Schlag und Verwandlung."
 }

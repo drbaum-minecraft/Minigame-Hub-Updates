@@ -1,5 +1,29 @@
 [
   {
+    "version": "0.26.1",
+    "build": 129,
+    "date": "2026-12-09",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Einheitliche Designansicht fuer Dame und Ludo mit grossen 3D-Vorschauen und kompakter Auswahl"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Klassisch und Neon im Fokus"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Neon-Dame: leuchtende Zugspur, Partikelexplosion beim Schlagen und animierte Verwandlung zur Dame"
+      },
+      {
+        "category": "Animationen",
+        "text": "Alle drei Animationen direkt im Designbereich und im Shop ansehen"
+      }
+    ]
+  },
+  {
     "version": "0.26.0",
     "build": 128,
     "date": "2026-12-08",
