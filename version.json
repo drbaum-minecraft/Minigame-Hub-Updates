@@ -1,7 +1,7 @@
 {
-    "version":  "0.26.3",
-    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.26.3.apk",
-    "notes":  "Memory: getrennte 3D-Designvorschauen und Kartenflip. Color Games: 50 Kampagnenlevel, neue Zahlen- und Formaufgaben, Ausmalmotive, 3D-Farbpads und Kanonen sowie verbesserte Bedienung auf Smartphones und Tablets.",
-    "versionCode":  131,
-    "sha256":  "263ac9ee0bab2d0116036552a28e53cda66a201350ba97b6b3f4c8f5b41bc00a"
+    "version":  "0.26.4",
+    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.26.4.apk",
+    "notes":  "Memory: 60 neue Paarmotive, vier neue Kartenrueckseiten, animierte Unterwasserwelt und Glastisch im Himmel mit fliegenden Voegeln und fahrenden Autos. Neue Map-Vorschau mit oder ohne Karten. Alle Designs sofort verfuegbar.",
+    "versionCode":  132,
+    "sha256":  "6fcf0234fcdd0158ff959cb8f99fbee99b92179ef01f2b579e2afb5eff0b68d2"
 }

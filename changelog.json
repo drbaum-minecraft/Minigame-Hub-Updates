@@ -1,5 +1,29 @@
 [
   {
+    "version": "0.26.4",
+    "build": 132,
+    "date": "2026-12-09",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Memory: 60 neue Paarmotive in den Kollektionen Obst & Gemüse, Farben und Verkehrsmittel"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Vier neue Kartenrückseiten: Sternbild, Botanik, Mosaik und Art Deco"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Animierte Unterwasser-Map und Glastisch im Himmel mit Vögeln und fahrenden Autos"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Designstudio mit Map-Vorschau mit oder ohne Karten"
+      }
+    ]
+  },
+  {
     "version": "0.26.3",
     "build": 131,
     "date": "2026-12-09",
