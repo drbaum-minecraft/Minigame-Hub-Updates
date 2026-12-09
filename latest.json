@@ -1,7 +1,7 @@
 {
-    "versionCode":  133,
-    "versionName":  "0.26.5",
-    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.26.5.apk",
-    "sha256":  "ea3c8855255c71feeebc79d0d718ad450d5686ad25ce07f449c8b9de573d3042",
-    "notes":  "Neuer Design-Reiter und direkte Designauswahl. Memory mit neuem Waldmotiv und fuenf Kartenrueckseiten. Dame mit groesserem Spielfeld und schnelleren Zuegen. Einheitlichere Ergebnisanzeigen auf Smartphones und Tablets."
+    "versionCode":  134,
+    "versionName":  "0.26.6",
+    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.26.6.apk",
+    "sha256":  "ec1885caede76183134f8e8fb07f0c3e5753048ddcdf25d8704eb5c62847f375",
+    "notes":  "Ludo: Elementals mit Feuer, Eis, Erde und Luft. Vier elementare Schlaganimationen, fliegende Figuren, Element-Wuerfel, vierteilige Map und zwoelf eigene Sounds. Kostenlos im Shop mit interaktiver Vorschau."
 }

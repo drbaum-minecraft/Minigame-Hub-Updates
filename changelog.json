@@ -1,5 +1,29 @@
 [
   {
+    "version": "0.26.6",
+    "build": 134,
+    "date": "2026-12-09",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Ludo: Elementals-Designreihe mit Feuer, Eis, Erde und Luft im Shop"
+      },
+      {
+        "category": "Animationen",
+        "text": "Elementflügel, Flug- und Beschwörungsanimationen sowie vier eigene Schlagsequenzen"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Vier Element-Reiche, passende Würfelmaterialien und zwölf neue Soundeffekte"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Interaktive Vorschau und kostenlose kosmetische Ausrüstung"
+      }
+    ]
+  },
+  {
     "version": "0.26.5",
     "build": 133,
     "date": "2026-12-09",
