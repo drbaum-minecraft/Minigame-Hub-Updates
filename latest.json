@@ -1,7 +1,7 @@
 {
-    "versionCode":  132,
-    "versionName":  "0.26.4",
-    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.26.4.apk",
-    "sha256":  "6fcf0234fcdd0158ff959cb8f99fbee99b92179ef01f2b579e2afb5eff0b68d2",
-    "notes":  "Memory: 60 neue Paarmotive, vier neue Kartenrueckseiten, animierte Unterwasserwelt und Glastisch im Himmel mit fliegenden Voegeln und fahrenden Autos. Neue Map-Vorschau mit oder ohne Karten. Alle Designs sofort verfuegbar."
+    "versionCode":  133,
+    "versionName":  "0.26.5",
+    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.26.5.apk",
+    "sha256":  "ea3c8855255c71feeebc79d0d718ad450d5686ad25ce07f449c8b9de573d3042",
+    "notes":  "Neuer Design-Reiter und direkte Designauswahl. Memory mit neuem Waldmotiv und fuenf Kartenrueckseiten. Dame mit groesserem Spielfeld und schnelleren Zuegen. Einheitlichere Ergebnisanzeigen auf Smartphones und Tablets."
 }

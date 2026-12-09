@@ -1,5 +1,29 @@
 [
   {
+    "version": "0.26.5",
+    "build": 133,
+    "date": "2026-12-09",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "eigener Reiter neben Spielregeln und Partie sowie direkte Designauswahl"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Memory: neues Waldmotiv, fünf eigenständige Kartenrückseiten statt Farbvarianten"
+      },
+      {
+        "category": "Animationen",
+        "text": "Dame: größeres Spielfeld und schnellere Zuganimationen"
+      },
+      {
+        "category": "Animationen",
+        "text": "Einheitlichere Ergebnisanzeigen auf Handys und Tablets, reduzierte Gewinnanimationen"
+      }
+    ]
+  },
+  {
     "version": "0.26.4",
     "build": 132,
     "date": "2026-12-09",
