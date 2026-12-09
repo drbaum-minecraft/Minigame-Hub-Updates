@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.26.7",
+    "build": 135,
+    "date": "2026-12-09",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Bugfixes",
+        "text": "Wartungsupdate: Korrekturen am Update-System und an der Fehlerbehandlung"
+      }
+    ]
+  },
+  {
     "version": "0.26.6",
     "build": 134,
     "date": "2026-12-09",

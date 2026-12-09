@@ -1,7 +1,7 @@
 {
-    "version":  "0.26.6",
-    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.26.6.apk",
-    "notes":  "Ludo: Elementals mit Feuer, Eis, Erde und Luft. Vier elementare Schlaganimationen, fliegende Figuren, Element-Wuerfel, vierteilige Map und zwoelf eigene Sounds. Kostenlos im Shop mit interaktiver Vorschau.",
-    "versionCode":  134,
-    "sha256":  "ec1885caede76183134f8e8fb07f0c3e5753048ddcdf25d8704eb5c62847f375"
+    "version":  "0.26.7",
+    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.26.7.apk",
+    "notes":  "Wartungsupdate: Korrekturen am Update-System und an der Fehlerbehandlung.",
+    "versionCode":  135,
+    "sha256":  "b9977d64cd8c1a68b38875cd53fc645a1dbd02d763e155979d1f5b41286cc5f0"
 }
