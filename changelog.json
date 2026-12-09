@@ -1,5 +1,29 @@
 [
   {
+    "version": "0.26.3",
+    "build": 131,
+    "date": "2026-12-09",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Bugfixes",
+        "text": "Memory: drei getrennte Designkategorien mit 3D-Vorschau und Kartenflip"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Color Games: 50 Kampagnenlevel, neue Zahlen- und Formaufgaben sowie erweiterte Ausmalmotive"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Color Sequence und Color Bomb: echte 3D-Farbpads und Kanonen"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Verbesserte Bedienung und Bildschirmaufteilung in allen vier Farbspielen, auch auf kleinen Smartphones und Tablets"
+      }
+    ]
+  },
+  {
     "version": "0.26.2",
     "build": 130,
     "date": "2026-12-09",

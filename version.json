@@ -1,7 +1,7 @@
 {
-    "version":  "0.26.2",
-    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.26.2.apk",
-    "notes":  "Getrennte Designvorschauen, neue Kategorie-Icons, verbesserter Ping Pong Multi-Modus, Neon-Schlaeger und Baelle mit Schweifen sowie neue Sounds fuer Dame und Ping Pong.",
-    "versionCode":  130,
-    "sha256":  "54341b1695fded0ab7b2a7aba3727638e8a7df9f7fc31a9bbada1487c71ab666"
+    "version":  "0.26.3",
+    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.26.3.apk",
+    "notes":  "Memory: getrennte 3D-Designvorschauen und Kartenflip. Color Games: 50 Kampagnenlevel, neue Zahlen- und Formaufgaben, Ausmalmotive, 3D-Farbpads und Kanonen sowie verbesserte Bedienung auf Smartphones und Tablets.",
+    "versionCode":  131,
+    "sha256":  "263ac9ee0bab2d0116036552a28e53cda66a201350ba97b6b3f4c8f5b41bc00a"
 }
