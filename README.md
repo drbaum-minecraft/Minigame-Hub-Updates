@@ -1,7 +1,42 @@
-# Minigames Together - Android Updates
+# Minigames Together
 
-Latest signed APK: [Minigames-Together-v0.26.4.apk](https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.26.4.apk)
+**Aktuelle Version: 0.26.4 (Build 132)**
 
-- [Current signed APK manifest](latest.json)
-- [Older Android client manifest](version.json)
-- Only the current APK is listed. Older versions remain in Git history; the source repository stays private.
+[Aktuelle Android-APK herunterladen](https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.26.4.apk)
+
+## 22 spielbare Spiele und Spielsammlungen
+
+- Buchstabensalat
+- Code Knacker
+- Color Games
+- Dame
+- Domino
+- Emoji Quiz
+- Galgenmännchen
+- Game Show
+- Heiße Kartoffel
+- Leiterspiel
+- Ludo
+- Memory
+- Ping Pong
+- Schiffe versenken
+- Schnelltippen
+- Stadt Land Fluss
+- Tic Tac Toe
+- UNO
+- Vier gewinnt
+- Wahr oder Falsch
+- Zahlen Duell
+- Zahlen Raten
+
+Color Games enthält vier Farbspiele und eine Kampagne mit 50 Leveln.
+Zusätzlich gibt es den Zufallsmodus. Je nach Spiel: Einzelspieler, lokale Partien oder Online-Multiplayer.
+
+## Updates
+
+- [Aktuelle Versionsinformationen](latest.json)
+- [Kompatibilitätsmanifest](version.json)
+- [Änderungen](changelog.json)
+
+Nur die neueste APK liegt im aktuellen Repository-Stand. Frühere Versionen bleiben in der Git-Historie.
+Der Quellcode ist privat.
