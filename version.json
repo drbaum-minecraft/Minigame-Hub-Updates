@@ -1,7 +1,7 @@
 {
-    "version":  "0.26.1",
-    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.26.1.apk",
-    "notes":  "Einheitliche Designansicht fuer Dame und Ludo, Klassisch und Neon, grosse 3D-Vorschauen und neue abspielbare Neon-Animationen fuer Zug, Schlag und Verwandlung.",
-    "versionCode":  129,
-    "sha256":  "4951049c0725fc7b30b1b963cbd53cf4ab608a9a122a2b877589810dbc50c78e"
+    "version":  "0.26.2",
+    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.26.2.apk",
+    "notes":  "Getrennte Designvorschauen, neue Kategorie-Icons, verbesserter Ping Pong Multi-Modus, Neon-Schlaeger und Baelle mit Schweifen sowie neue Sounds fuer Dame und Ping Pong.",
+    "versionCode":  130,
+    "sha256":  "54341b1695fded0ab7b2a7aba3727638e8a7df9f7fc31a9bbada1487c71ab666"
 }

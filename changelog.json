@@ -1,5 +1,29 @@
 [
   {
+    "version": "0.26.2",
+    "build": 130,
+    "date": "2026-12-09",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Getrennte Brett-, Figuren- und Wuerfelvorschauen sowie neue Kategorie-Icons"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Ping Pong: sichtbare Spawnphase und abgestufte Geschwindigkeiten im Multi-Modus"
+      },
+      {
+        "category": "Animationen",
+        "text": "Neon Pack fuer Ping Pong mit leuchtenden Schlaegern, Ball-Schweifen und Trefferanimationen"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Neue Neon-Sounds fuer Ping Pong und Dame"
+      }
+    ]
+  },
+  {
     "version": "0.26.1",
     "build": 129,
     "date": "2026-12-09",
