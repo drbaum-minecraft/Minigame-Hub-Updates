@@ -1,5 +1,25 @@
 [
   {
+    "version": "0.26.8",
+    "build": 136,
+    "date": "2026-12-09",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Ludo: Elementals mit neuen 3D-Heimatfeldern und detaillierteren Figuren"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Flugoption, gerichtete Spezialbewegungen und Spawn-Effekte"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Neue Würfeloptik und vier Farbvorschauen für Klassisch, Neon und Elementals"
+      }
+    ]
+  },
+  {
     "version": "0.26.7",
     "build": 135,
     "date": "2026-12-09",
