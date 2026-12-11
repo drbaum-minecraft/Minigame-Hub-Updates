@@ -1,5 +1,37 @@
 [
   {
+    "version": "0.27.0",
+    "build": 137,
+    "date": "2026-12-11",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Neues Fortschrittssystem mit getrennten Lobby- und Spielleveln, Gems und Levelpfaden"
+      },
+      {
+        "category": "Design",
+        "text": "neue Themes, Arenen und freischaltbare Memory-Designs"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Shop mit Designpaketen und kostenlosen Tagesbelohnungen"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Power-ups fuer Memory, Ludo und Ping Pong"
+      },
+      {
+        "category": "Animationen",
+        "text": "Animationen: ueberarbeitete XP-Belohnungen und neue Sounds"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Korrekturen bei Memory, Ergebnisanzeigen und Kontosynchronisierung"
+      }
+    ]
+  },
+  {
     "version": "0.26.8",
     "build": 136,
     "date": "2026-12-09",

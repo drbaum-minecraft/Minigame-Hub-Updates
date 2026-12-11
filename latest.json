@@ -1,7 +1,7 @@
 {
-    "versionCode":  136,
-    "versionName":  "0.26.8",
-    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.26.8.apk",
-    "sha256":  "8c923b3c15b6c37fefa630c6b751f4bc13139055391db9539a316ac862de9861",
-    "notes":  "Ludo: ueberarbeitete Elementals-Heimatfelder und Figuren, Flugoption, gerichtete Spezialbewegungen, Spawn-Effekte und vier Farbvorschauen fuer alle Wuerfeldesigns."
+    "versionCode":  137,
+    "versionName":  "0.27.0",
+    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.27.0.apk",
+    "sha256":  "245d74b93f630d5a5c502ec8c34195e7f1cbb02e594a1ec2449dcad1968288a4",
+    "notes":  "Vorabfassung zur praktischen Erprobung: neues Fortschrittssystem, Levelpfade, Gems, Designs, Shop und Power-ups. Multiplayer-Abnahme auf echten Geraeten steht noch aus."
 }
