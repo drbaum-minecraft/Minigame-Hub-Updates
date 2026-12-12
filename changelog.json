@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.27.1",
+    "build": 138,
+    "date": "2026-12-11",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Isolierter lokaler Beta-Testmodus mit Testguthaben, Level-Presets und Reset"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Gleich grosse Multiplayer-Karten im Hochformat und animiertes Tagesgeschenk"
+      }
+    ]
+  },
+  {
     "version": "0.27.0",
     "build": 137,
     "date": "2026-12-11",

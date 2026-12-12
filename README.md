@@ -1,8 +1,8 @@
 # Minigames Together
 
-**Aktuelle Version: 0.27.0 (Build 137)**
+**Aktuelle Version: 0.27.1 (Build 138)**
 
-[Aktuelle Android-APK herunterladen](https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.27.0.apk)
+[Aktuelle Android-APK herunterladen](https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.27.1.apk)
 
 ## 22 spielbare Spiele und Spielsammlungen
 

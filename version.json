@@ -1,7 +1,7 @@
 {
-    "version":  "0.27.0",
-    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.27.0.apk",
-    "notes":  "Vorabfassung zur praktischen Erprobung: neues Fortschrittssystem, Levelpfade, Gems, Designs, Shop und Power-ups. Multiplayer-Abnahme auf echten Geraeten steht noch aus.",
-    "versionCode":  137,
-    "sha256":  "245d74b93f630d5a5c502ec8c34195e7f1cbb02e594a1ec2449dcad1968288a4"
+    "version":  "0.27.1",
+    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.27.1.apk",
+    "notes":  "Neuer Arcade-Shop mit Designkollektionen, Profil-Levelanzeige, Tagesgeschenk und neuer Fortschrittssaison. Bisherige Fortschrittsdaten bleiben archiviert. Verbesserte Multiplayer-Auswahl.",
+    "versionCode":  138,
+    "sha256":  "3a7ea5f6f946fd33a3a59422ee8a86d2250530fbe1ae979bba114d9577687542"
 }
