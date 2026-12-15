@@ -1,5 +1,37 @@
 [
   {
+    "version": "0.27.2",
+    "build": 139,
+    "date": "2026-12-15",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Color Games: genauere Siegbedingung, stabilere Zahleneingabe und verbesserte 3D-Farbkn\\u00f6pfe"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Ping Pong: fortlaufende Punktwertung im Multi-Modus"
+      },
+      {
+        "category": "Design",
+        "text": "klassische Theme-Hintergr\\u00fcnde und verbesserte Geschenk-\\u00d6ffnungsanimation"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Spielanleitungen und kurze \\u00dcbungen f\\u00fcr die verf\\u00fcgbaren Spiele"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Verbesserte Anzeige der Spieleranzahl und des Lobby-Levels"
+      },
+      {
+        "category": "Animationen",
+        "text": "Ludo: eigene Laufanimation f\\u00fcr Elementals"
+      }
+    ]
+  },
+  {
     "version": "0.27.1",
     "build": 138,
     "date": "2026-12-11",
