@@ -1,7 +1,7 @@
 {
-    "version":  "0.27.2",
-    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.27.2.apk",
-    "notes":  "Color Games: stabilere Eingabe und genaue Farbwertung. Verbesserte Spielanleitungen, klassische Theme-Hintergrunde, Tagesgeschenk und Ping Pong.",
-    "versionCode":  139,
-    "sha256":  "e7095ae7a74943a2302bf7330542f518bbca62a4389c09804552ec9150354812"
+  "versionCode": 140,
+  "sha256": "539a5212be64cda57df75ce86ec7b301b50c90740dced8c09ad89fd995b1b19c",
+  "notes": "Neue Spielanleitungen, Farben merken, Ping Pong Multi, klassische Hintergruende und korrigierte Spieleinladungen.",
+  "version": "0.27.3",
+  "apk_url": "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.27.3.apk"
 }

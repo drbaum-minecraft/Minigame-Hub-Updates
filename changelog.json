@@ -1,5 +1,41 @@
 [
   {
+    "version": "0.27.3",
+    "build": 140,
+    "date": "2026-12-16",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Online",
+        "text": "Online-Fixes: Spieleinladungen für Dame, Leiterspiel, Game Show, Code Knacker und Color Games korrigiert"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Ping Pong: Multi ab Spiellevel 10 mit den Zielen 25, 35 und 50. Bei älteren Mitspielern bleibt der klassische Modus"
+      },
+      {
+        "category": "Online",
+        "text": "Farben merken: Einzelspieler-Level und Duelle gegen Bots oder online. Ohne lokalen Duellmodus und mit klarerem 3D-Leuchteffekt"
+      },
+      {
+        "category": "Spielregeln",
+        "text": "Spielregeln: aktuelle Optionen, Freischaltungen und spielbare Übungen für alle 23 Spiele"
+      },
+      {
+        "category": "Design",
+        "text": "klassische Theme-Hintergründe wiederhergestellt. Das App-Icon bleibt gleich"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Shop: Tagesgeschenk am Ende des Shops finden. Geschenkte Power-ups sammeln und nach der Freischaltung verwenden"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Android: Minigames Together wird bei der Installation als Spiel gekennzeichnet"
+      }
+    ]
+  },
+  {
     "version": "0.27.2",
     "build": 139,
     "date": "2026-12-15",
@@ -7,7 +43,7 @@
     "changes": [
       {
         "category": "Verbesserungen",
-        "text": "Color Games: genauere Siegbedingung, stabilere Zahleneingabe und verbesserte 3D-Farbkn\\u00f6pfe"
+        "text": "Color Games: genauere Siegbedingung, stabilere Zahleneingabe und verbesserte 3D-Farbknöpfe"
       },
       {
         "category": "Verbesserungen",
@@ -15,11 +51,11 @@
       },
       {
         "category": "Design",
-        "text": "klassische Theme-Hintergr\\u00fcnde und verbesserte Geschenk-\\u00d6ffnungsanimation"
+        "text": "klassische Theme-Hintergründe und verbesserte Geschenk-Öffnungsanimation"
       },
       {
         "category": "Verbesserungen",
-        "text": "Spielanleitungen und kurze \\u00dcbungen f\\u00fcr die verf\\u00fcgbaren Spiele"
+        "text": "Spielanleitungen und kurze Übungen für die verfügbaren Spiele"
       },
       {
         "category": "Verbesserungen",
@@ -27,7 +63,7 @@
       },
       {
         "category": "Animationen",
-        "text": "Ludo: eigene Laufanimation f\\u00fcr Elementals"
+        "text": "Ludo: eigene Laufanimation für Elementals"
       }
     ]
   },
