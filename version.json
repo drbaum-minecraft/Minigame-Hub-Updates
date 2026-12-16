@@ -1,7 +1,7 @@
 {
-  "versionCode": 140,
-  "sha256": "539a5212be64cda57df75ce86ec7b301b50c90740dced8c09ad89fd995b1b19c",
-  "notes": "Neue Spielanleitungen, Farben merken, Ping Pong Multi, klassische Hintergruende und korrigierte Spieleinladungen.",
-  "version": "0.27.3",
-  "apk_url": "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.27.3.apk"
+    "version":  "0.27.4",
+    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.27.4.apk",
+    "notes":  "Schiffe versenken: 3D-Kamera und Spielfeld-Rendering optimiert. Ludo jetzt nur in 3D, mit abschaltbarem Farbrand im Standarddesign. Klassische Hintergruende unveraendert.",
+    "versionCode":  141,
+    "sha256":  "33e3353de4c5b3f79e78ee7e6d203be90375cd00c9d0e6f55c9952a2167d969a"
 }

@@ -1,5 +1,25 @@
 [
   {
+    "version": "0.27.4",
+    "build": 141,
+    "date": "2026-12-16",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Schiffe versenken: Die 3D-Kamera und das Zeichnen des Spielfelds wurden optimiert"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Ludo: Das Spielfeld gibt es jetzt nur noch in 3D. Beim Standarddesign lässt sich der farbige Rand ein- und ausschalten"
+      },
+      {
+        "category": "Design",
+        "text": "Die sechs klassischen Theme-Hintergründe bleiben erhalten"
+      }
+    ]
+  },
+  {
     "version": "0.27.3",
     "build": 140,
     "date": "2026-12-16",
