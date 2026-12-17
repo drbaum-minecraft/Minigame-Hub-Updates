@@ -1,7 +1,7 @@
 {
-    "versionCode":  142,
-    "versionName":  "0.27.5",
-    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.27.5.apk",
-    "sha256":  "98f6e783683fcaf49f40de44974ecffb1c2103d14500260045e69be53f24441a",
-    "notes":  "Leistung und Diagnose: Ein Schalter in den Einstellungen. Beim ersten Einschalten fragt die App nach deiner Zustimmung."
+    "versionCode":  143,
+    "versionName":  "0.27.6",
+    "apkUrl":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.27.6.apk",
+    "sha256":  "6e2c6a71841912337a9a3d36770f19c742b98b20260712592c2e54a9383faa75",
+    "notes":  "Arcade-Shop: Auf Tablets passen mehr Kollektionen nebeneinander; Preise und Vorschau sind leichter sichtbar."
 }

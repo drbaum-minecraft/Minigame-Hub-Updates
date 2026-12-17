@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.27.6",
+    "build": 143,
+    "date": "2026-12-17",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Arcade-Shop: Auf Tablets passen mehr Kollektionen nebeneinander. Kompaktere Vorschaubilder lassen mehr Platz fuer Preise und Aktionen"
+      }
+    ]
+  },
+  {
     "version": "0.27.5",
     "build": 142,
     "date": "2026-12-16",

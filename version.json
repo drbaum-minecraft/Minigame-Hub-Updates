@@ -1,7 +1,7 @@
 {
-    "version":  "0.27.5",
-    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.27.5.apk",
-    "notes":  "Leistung und Diagnose: Ein Schalter in den Einstellungen. Beim ersten Einschalten fragt die App nach deiner Zustimmung.",
-    "versionCode":  142,
-    "sha256":  "98f6e783683fcaf49f40de44974ecffb1c2103d14500260045e69be53f24441a"
+    "version":  "0.27.6",
+    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.27.6.apk",
+    "notes":  "Arcade-Shop: Auf Tablets passen mehr Kollektionen nebeneinander; Preise und Vorschau sind leichter sichtbar.",
+    "versionCode":  143,
+    "sha256":  "6e2c6a71841912337a9a3d36770f19c742b98b20260712592c2e54a9383faa75"
 }
