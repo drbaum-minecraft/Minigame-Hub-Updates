@@ -1,7 +1,7 @@
 {
-    "version":  "0.27.6",
-    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.27.6.apk",
-    "notes":  "Arcade-Shop: Auf Tablets passen mehr Kollektionen nebeneinander; Preise und Vorschau sind leichter sichtbar.",
-    "versionCode":  143,
-    "sha256":  "6e2c6a71841912337a9a3d36770f19c742b98b20260712592c2e54a9383faa75"
+    "version":  "0.27.7",
+    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.27.7.apk",
+    "notes":  "Multiplayer: Mitspieler sehen das Design des Hosts, inklusive Hintergrund, Arena und Ludo-Farbrand.",
+    "versionCode":  144,
+    "sha256":  "08a215de1fdfad4806cd65b58f5060b2eb366cd51652e6c04917663dbfc0d0d0"
 }
