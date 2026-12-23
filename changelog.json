@@ -1,5 +1,29 @@
 [
   {
+    "version": "0.28.0",
+    "build": 146,
+    "date": "2026-12-23",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Neues Spiel",
+        "text": "Stadtimperium, ein animiertes 3D-Brettspiel mit vier individuellen Silberfiguren"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Figurenauswahl fuer lokale Partien mit 2 bis 4 Spielern und Partien gegen Bots"
+      },
+      {
+        "category": "Online",
+        "text": "Online: Stadtimperium zu zweit per Lobbycode mit gemeinsamer Figurenauswahl und synchronisiertem Spielstand"
+      },
+      {
+        "category": "Design",
+        "text": "eigenes detailreiches Brett, animierte 3D-Wuerfel und individuelle Lauf-, Sprung- und Fluganimationen"
+      }
+    ]
+  },
+  {
     "version": "0.27.7",
     "build": 144,
     "date": "2026-12-18",

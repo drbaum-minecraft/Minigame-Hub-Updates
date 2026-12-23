@@ -1,10 +1,10 @@
 # Minigames Together
 
-**Aktuelle Version: 0.27.7 (Build 144)**
+**Aktuelle Version: 0.28.0 (Build 146)**
 
-[Aktuelle Android-APK herunterladen](https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.27.7.apk)
+[Aktuelle Android-APK herunterladen](https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.28.0.apk)
 
-## 22 spielbare Spiele und Spielsammlungen
+## 23 spielbare Spiele und Spielsammlungen
 
 - Buchstabensalat
 - Code Knacker
@@ -22,6 +22,7 @@
 - Schiffe versenken
 - Schnelltippen
 - Stadt Land Fluss
+- Stadtimperium
 - Tic Tac Toe
 - UNO
 - Vier gewinnt

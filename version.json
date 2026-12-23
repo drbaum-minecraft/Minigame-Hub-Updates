@@ -1,7 +1,7 @@
 {
-    "version":  "0.27.7",
-    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.27.7.apk",
-    "notes":  "Multiplayer: Mitspieler sehen das Design des Hosts, inklusive Hintergrund, Arena und Ludo-Farbrand.",
-    "versionCode":  144,
-    "sha256":  "08a215de1fdfad4806cd65b58f5060b2eb366cd51652e6c04917663dbfc0d0d0"
+    "version":  "0.28.0",
+    "apk_url":  "https://raw.githubusercontent.com/drbaum-minecraft/Minigame-Hub-Updates/main/Minigames-Together-v0.28.0.apk",
+    "notes":  "Neues 3D-Brettspiel Stadtimperium mit Figurenauswahl, 2-4 lokalen Spielern, Bots und Online-Partien zu zweit per Lobbycode. Vier animierte Silberfiguren und Wuerfelinteraktionen.",
+    "versionCode":  146,
+    "sha256":  "8144fb8e45571127d154f9c004ce697e477faa0c5a38ae84a7b7e758aa8de400"
 }
