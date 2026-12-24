@@ -1,5 +1,117 @@
 [
   {
+    "version": "0.29.4",
+    "build": 151,
+    "date": "2026-12-24",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "Color Blind mit plastischen, gleichmäßig beleuchteten Farbpunkten"
+      },
+      {
+        "category": "Design",
+        "text": "Farben merken mit eigenständiger 3D-Konsole und animierten Farbtasten"
+      },
+      {
+        "category": "Design",
+        "text": "Color Bomb mit keramischer Spielfläche und neuen 3D-Farbkanonen"
+      },
+      {
+        "category": "Design",
+        "text": "Color Rush mit dreidimensionalem Spielfeld, klaren Wegen und Figuren"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Verbesserungen: Gemeinsame neue Spielansichten für Tutorials und unterstützte Spielmodi"
+      }
+    ]
+  },
+  {
+    "version": "0.29.3",
+    "build": 150,
+    "date": "2026-12-24",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "Stadtimperium mit dreidimensionalen Kauf- und Auktionskarten direkt am Spielfeld, vollständig sichtbaren Kontoständen und animierten Geldtransfers"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Grundstücksübersicht als gruppiertes Kartenraster mit Besitzerprofilen, Mietvorschau und Hypotheken"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Ein gemeinsamer 3D-Ereigniskartenstapel mit flüssigerem Kartenflug und 50 Standard- sowie 50 Extremereignissen in Deutsch und Englisch"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Spielsprachenauswahl folgt standardmäßig der tatsächlich eingestellten App-Sprache"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Zuverlässigere UI-Klicksounds bei bestätigten Interaktionen, einschließlich schneller aufeinanderfolgender Klicks"
+      }
+    ]
+  },
+  {
+    "version": "0.29.2",
+    "build": 149,
+    "date": "2026-12-24",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "Stadtimperium im Vollbild mit kompakten Profilen, aktiver Spieleranzeige und leuchtendem, anklickbarem Würfel"
+      },
+      {
+        "category": "Spielregeln",
+        "text": "Spielregeln: Straßen und Flughäfen direkt am Feld kaufen oder im optionalen Auktionsmodus versteigern"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Ereigniskarten mit lesbarem 3D-Kartentext und individueller Anzeige für Mitspieler"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Ruhigere Würfelbewegung, seltene Figurenkollisionen und passende Originalsounds"
+      },
+      {
+        "category": "Online",
+        "text": "Online: gemeinsame Feldentscheidungen und Auktionen mit Wiederanbindung"
+      },
+      {
+        "category": "Bugfixes",
+        "text": "Bugfixes: stabiler 3D-Start und Feldaktionen nach abgeschlossener Kamerafahrt"
+      }
+    ]
+  },
+  {
+    "version": "0.29.1",
+    "build": 148,
+    "date": "2026-12-24",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "Vier Gewinnt mit durchgehender klassischer Vollbild-Spielansicht und kompaktem Profil-Overlay"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Vollbild-Geschenkintro mit kleinem blauem Überspringen-Symbol und gemeinsamer Mehrspieler-Abstimmung"
+      },
+      {
+        "category": "Animationen",
+        "text": "Kurze animierte Spielhinweise, flüssiger Übergang in die Partie und verbesserte Spinnenanimation"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Bessere Darstellung im Hoch- und Querformat"
+      }
+    ]
+  },
+  {
     "version": "0.29.0",
     "build": 147,
     "date": "2026-12-24",

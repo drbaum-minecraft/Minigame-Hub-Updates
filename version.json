@@ -1,7 +1,7 @@
 {
-  "version": "0.29.0",
-  "apk_url": "https://github.com/drbaum-minecraft/Minigame-Hub-Updates/releases/download/v0.29.0/Minigames-Together-v0.29.0.apk",
-  "notes": "Big 3D Update",
-  "versionCode": 147,
-  "sha256": "38a71a38af503298e28d1e97a6998025072e497a8779a036ee9de94c88a8f2c8"
+  "version": "0.29.4",
+  "apk_url": "https://github.com/drbaum-minecraft/Minigame-Hub-Updates/releases/download/v0.29.4/Minigames-Together-v0.29.4.apk",
+  "notes": "Color Games: neues 3D-Design für Color Blind, Farben merken, Color Bomb und Color Rush. Die Änderungen an Vier Gewinnt und Stadtimperium sind ebenfalls enthalten.",
+  "versionCode": 151,
+  "sha256": "fa51504d4c1e49b7aa3b57540fc4cc0215935423f42b3e1199c292d8be96d400"
 }
