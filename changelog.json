@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.29.0",
+    "build": 147,
+    "date": "2026-12-24",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Big 3D Update"
+      }
+    ]
+  },
+  {
     "version": "0.28.0",
     "build": 146,
     "date": "2026-12-23",
