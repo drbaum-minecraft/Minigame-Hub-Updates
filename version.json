@@ -1,7 +1,7 @@
 {
-  "version": "0.29.9",
-  "apk_url": "https://github.com/drbaum-minecraft/Minigame-Hub-Updates/releases/download/v0.29.9/Minigames-Together-v0.29.9.apk",
-  "notes": "Performance- und Datenschutz-Update: weniger Leerlaufarbeit in Memory und Color Games, weitere 3D-/Pong-Optimierungen, freiwillige automatische Leistungsdiagnosen und bestätigte Kontolöschung. Enthalten sind auch die zuletzt vorbereiteten Verbesserungen an Stadtimperium, Vier Gewinnt und Color Games.",
-  "versionCode": 156,
-  "sha256": "123d37faea0f8b6c8688585e56aa67b4a1e69f318e4e51f96c5c441f7ddd6a16"
+  "version": "0.29.10",
+  "apk_url": "https://github.com/drbaum-minecraft/Minigame-Hub-Updates/releases/download/v0.29.10/Minigames-Together-v0.29.10.apk",
+  "notes": "Stadtimperium: kompakter Straßenhandel mit zwei Angebotsseiten, direkter Ablauf beim Nichtkaufen sowie kurzer Miet-Hinweis und klare Zahlungsdarstellung.",
+  "versionCode": 157,
+  "sha256": "b9d422db28fc87a602d522f31baf1c45a851959a425a8328078175ccb4c4a923"
 }
