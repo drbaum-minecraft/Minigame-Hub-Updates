@@ -1,5 +1,37 @@
 [
   {
+    "version": "0.29.11",
+    "build": 158,
+    "date": "2026-12-25",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Spielregeln",
+        "text": "Spielregeln: Stadtimperium mit Normal- und Pro-Bots. Normal handelt fair und macht Gegenangebote"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Sonderfeld: animiertes Gl?cksrad mit Drehger?usch, verst?ndlichen Effekten, 25 Euro je W?rfelpunkt beim Goldenen Zug und stapelbaren Startbonus-Effekten"
+      },
+      {
+        "category": "Online",
+        "text": "Online: Stadtimperium mit zwei bis vier Teilnehmern einschlie?lich Host-gesteuerter Bots und Teilnehmer?bersicht"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Handel und Stra?en: kompakter Dialog, Partnerauswahl mit Besitz und Geld, klarere Betr?ge, Haus-Icons und Hypothekenmarkierung"
+      },
+      {
+        "category": "Spielregeln",
+        "text": "Spielregeln: manuelle Hypotheken und Aufgabe statt automatischer Notverkauf"
+      },
+      {
+        "category": "Design",
+        "text": "bessere Feldsymbole, klarere Ereigniskarten, W?rfel-Schaltfl?che und 3D-Siegesanimation mit umfallenden Figuren und Feuerwerk"
+      }
+    ]
+  },
+  {
     "version": "0.29.10",
     "build": 157,
     "date": "2026-12-25",

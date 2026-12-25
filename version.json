@@ -1,7 +1,7 @@
 {
-  "version": "0.29.10",
-  "apk_url": "https://github.com/drbaum-minecraft/Minigame-Hub-Updates/releases/download/v0.29.10/Minigames-Together-v0.29.10.apk",
-  "notes": "Stadtimperium: kompakter Straßenhandel mit zwei Angebotsseiten, direkter Ablauf beim Nichtkaufen sowie kurzer Miet-Hinweis und klare Zahlungsdarstellung.",
-  "versionCode": 157,
-  "sha256": "b9d422db28fc87a602d522f31baf1c45a851959a425a8328078175ccb4c4a923"
+  "version": "0.29.11",
+  "apk_url": "https://github.com/drbaum-minecraft/Minigame-Hub-Updates/releases/download/v0.29.11/Minigames-Together-v0.29.11.apk",
+  "notes": "Stadtimperium: Normal- und Pro-Bots, taktischer Handel, neues Sonderfeld, klarere Oberflaechen, manuelle Hypotheken und korrigiertes Spielende.",
+  "versionCode": 158,
+  "sha256": "68fd2e61bf2a9eb94ecf049bc3096989230093c38e42505c6c9af1ca81b5a2bd"
 }
