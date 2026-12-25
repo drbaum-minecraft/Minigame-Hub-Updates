@@ -1,5 +1,105 @@
 [
   {
+    "version": "0.29.9",
+    "build": 156,
+    "date": "2026-12-25",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Konto: Sichere Kontolöschung über eine authentifizierte Firebase-Anfrage und serverseitig bestätigten Abschluss. Während der Bearbeitung ruht die..."
+      }
+    ]
+  },
+  {
+    "version": "0.29.8",
+    "build": 155,
+    "date": "2026-12-25",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Datenschutz: Freiwillige Leistungsdiagnosen mit einfacher Ersteinrichtung und Schalter"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Performance: Begrenzte technische Leistungsberichte ohne exakte Gerätedaten oder persistente Versandwarteschlange"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Konto: Kontolöschung mit neuer serverseitiger Bestätigung vorbereitet"
+      }
+    ]
+  },
+  {
+    "version": "0.29.7",
+    "build": 154,
+    "date": "2026-12-25",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Performance: Memory zeichnet ruhende Spielfelder nur bei erforderlichen Änderungen neu"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Performance: Color Games reduziert unnötige native Abfragen im Leerlauf, neue Eingaben und Größenänderungen wecken den Renderer"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Performance: Gemeinsame 3D-Oberflächen, Pong, Stadtimperium und Katalog vermeiden wiederholte unveränderte Berechnungen"
+      }
+    ]
+  },
+  {
+    "version": "0.29.6",
+    "build": 153,
+    "date": "2026-12-25",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "Vier Gewinnt wird beim Tragen am Rahmen gegriffen, mit Daumen vorne und Fingern hinten. Hände bleiben außerhalb der Spielöffnungen"
+      }
+    ]
+  },
+  {
+    "version": "0.29.5",
+    "build": 152,
+    "date": "2026-12-25",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "Color Games mit schärferen Motiven, verbesserten Farbkanonen, 3D-Barrieren und einheitlicher Vollbildansicht"
+      },
+      {
+        "category": "Bugfixes",
+        "text": "Bugfixes: Color Bomb beendet vollständig gefüllte Motive ab 99 Prozent zuverlässig"
+      },
+      {
+        "category": "Spielregeln",
+        "text": "Spielregeln: Stadtimperium mit Zusatzwurf bei einer 6, einem regulären Gefängnis-Aussetzer und kurzer Besuchs-/Mietanzeige"
+      },
+      {
+        "category": "Online",
+        "text": "Online: Grundstückshandel mit Beträgen, Gegenangeboten, Annahme und Ablehnung"
+      },
+      {
+        "category": "Design",
+        "text": "Stadtimperium mit korrigierten Figurenmarkierungen, kürzeren Pausen und farblich animierten Geldbeträgen"
+      },
+      {
+        "category": "Design",
+        "text": "Vier Gewinnt: bessere Finger- und Handgelenkhaltung, sauberer Papierkontakt, korrigierter Brettgriff, neutrale Schachteln, stabiler Regalspiel-Übergang"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Verbesserungen: Beta Testing kann in der eigenen Wartelobby aktiviert und deaktiviert werden"
+      }
+    ]
+  },
+  {
     "version": "0.29.4",
     "build": 151,
     "date": "2026-12-24",
