@@ -1,5 +1,37 @@
 [
   {
+    "version": "0.29.12",
+    "build": 159,
+    "date": "2026-12-26",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Spielregeln",
+        "text": "Spielregeln: Stadtimperium mit wahlweise einem Würfel oder zwei Würfeln. Im Zwei-Würfel-Modus wird bei einem Pasch erneut gewürfelt"
+      },
+      {
+        "category": "Bugfixes",
+        "text": "Bugfixes: Ereigniskarten erscheinen vor der Zahlungsaufforderung. Bot-Züge, Hypothekenmeldungen und Mietzahlungen sind besser nachvollziehbar"
+      },
+      {
+        "category": "Design",
+        "text": "Vollbildansichten für Hypotheken und Straßen, kompakte Mietvorschau und direkte Bauentscheidung auf eigenen bebaubaren Feldern"
+      },
+      {
+        "category": "Design",
+        "text": "Stadtimperium mit ruhigerer Kamera, kleinen Profilstatus-Symbolen und einem transparenten Rematch-Bereich nach dem Feuerwerk"
+      },
+      {
+        "category": "Online",
+        "text": "Online: Kompaktere Lobby mit klarer Host-Auswahl und besserer Bot-Anzeige"
+      },
+      {
+        "category": "Design",
+        "text": "Color Rush mit frei beweglichen Kugeln ohne Sockel, und schnellere Anzeige der Spiel-XP"
+      }
+    ]
+  },
+  {
     "version": "0.29.11",
     "build": 158,
     "date": "2026-12-25",
