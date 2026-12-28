@@ -1,7 +1,7 @@
 {
-  "versionCode": 159,
-  "versionName": "0.29.12",
-  "apkUrl": "https://github.com/drbaum-minecraft/Minigame-Hub-Updates/releases/download/v0.29.12/Minigames-Together-v0.29.12.apk",
-  "sha256": "3ee4847de8605a243ccbe71cb5a165ee0cfb1b818f1ee2d56faeb95f05f2bb2e",
-  "notes": "Schiffe versenken: Classic V3, manuelle Flottenplatzierung, neue Animationen und Sounds. Stadtimperium: zwei Wuerfel, bessere Zahlungen und Uebersichten; Lobby, Color Rush und XP verbessert."
+  "versionCode": 164,
+  "versionName": "0.29.17",
+  "apkUrl": "https://github.com/drbaum-minecraft/Minigame-Hub-Updates/releases/download/v0.29.17/Minigames-Together-v0.29.17.apk",
+  "sha256": "b09e64433d6a67e287eecb54acb786c4188d2f6de78fcb680db25a73c4592a25",
+  "notes": "Ludo: neue Neon- und Elementals-3D-Modelle, automatische Kamera, bessere Sprung-, Treffer- und Siegesanimationen sowie passende Sounds. Weitere Verbesserungen an Oberflaeche und Spielablauf."
 }

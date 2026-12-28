@@ -1,5 +1,101 @@
 [
   {
+    "version": "0.29.17",
+    "build": 164,
+    "date": "2026-12-28",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "Ludo mit neuen Neon- und Elementals-3D-Modellen, quadratischen Spielfeldern und symmetrischen Startplätzen"
+      },
+      {
+        "category": "Animationen",
+        "text": "Animationen: Eigene Treffer-, Eintritts-, Sprung- und Siegesanimationen, passende Effekte und Sounds"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Verbesserungen: Ludo-Kamera folgt der bewegten Figur automatisch und zeigt danach wieder das ganze Brett"
+      }
+    ]
+  },
+  {
+    "version": "0.29.16",
+    "build": 163,
+    "date": "2026-12-27",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Bugfixes",
+        "text": "Bugfixes: Fehler beim App-Start dauerhaft korrigiert und nicht verwendete Anzeige entkoppelt"
+      }
+    ]
+  },
+  {
+    "version": "0.29.15",
+    "build": 162,
+    "date": "2026-12-27",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Bugfixes",
+        "text": "Bugfixes: Absturz beim Start der App behoben"
+      }
+    ]
+  },
+  {
+    "version": "0.29.14",
+    "build": 161,
+    "date": "2026-12-27",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "Shop mit kompakter Guthabenanzeige, Neon- und Elementals-Kollektionen und 360-Grad-Vorschauen der enthaltenen 3D-Modelle"
+      },
+      {
+        "category": "Animationen",
+        "text": "Animationen: Tagesgeschenk mit neuem dreidimensionalem Geschenk und Öffnungsanimation"
+      },
+      {
+        "category": "Bugfixes",
+        "text": "Bugfixes: Gewähltes App-Design bleibt beim Start erhalten, auch während das Profil lädt"
+      },
+      {
+        "category": "Design",
+        "text": "Startseite mit kompakterer Levelanzeige und Stadtimperium mit Spielversionsanzeige 1.1"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Verbesserungen: Übersichtlichere Kontoeinstellungen, Privatsphäre, Audio-Einstellungen, Einladungen und App-Design-Vorschauen"
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Verbesserungen: Game-Show-Optionen direkt im Spiel, kompaktere Beta-Steuerung und aktualisierte Credits"
+      }
+    ]
+  },
+  {
+    "version": "0.29.13",
+    "build": 160,
+    "date": "2026-12-26",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Design",
+        "text": "Schiffe versenken mit großem Spielfeld, automatischer Kamera, Flotteneinlauf, Wasserfontänen und Bestätigung direkt am Ziel."
+      },
+      {
+        "category": "Spielmodi",
+        "text": "3D-Flotte mit Animationen oder schnelles klassisches 2D; in Online-Partien gibt der Host die Ansicht vor."
+      },
+      {
+        "category": "Bugfixes",
+        "text": "Code Knacker behält das Zahlenfeld beim Öffnen der Tastatur. Kompakte Spieltitel, Lobby und Ergebnisanzeige."
+      }
+    ]
+  },
+  {
     "version": "0.29.12",
     "build": 159,
     "date": "2026-12-26",
