@@ -1,7 +1,7 @@
 {
-  "versionCode": 165,
-  "versionName": "0.30.0",
-  "apkUrl": "https://github.com/drbaum-minecraft/Minigame-Hub-Updates/releases/download/v0.30.0/Minigames-Together-v0.30.0.apk",
-  "sha256": "ee42016fb2989ed73ec99daab0e8b66f261723277706b71702a0eea7f6248183",
-  "notes": "Performance-Update: schnellerer App-Start, weniger Renderarbeit, fluessigere Bedienung und bessere Ansichten auf Handys und Tablets. Online-Verbindungen, Spielregeln und mehrere Minigames verbessert."
+  "versionCode": 166,
+  "versionName": "0.30.1",
+  "apkUrl": "https://github.com/drbaum-minecraft/Minigame-Hub-Updates/releases/download/v0.30.1/Minigames-Together-v0.30.1.apk",
+  "sha256": "367768f262941f41f4bcdc92be22b1aa3091af99ec259b7f4007202b4ae7304b",
+  "notes": "Hotfix: Diagnose-Abfrage funktioniert auch nach uebersprungenen Updates. Optionale dauerhafte FPS-Anzeige und verbesserte Live-Downloadanzeige mit weniger Anfragen."
 }
