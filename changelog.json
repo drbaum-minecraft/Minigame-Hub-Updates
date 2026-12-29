@@ -1,5 +1,33 @@
 [
   {
+    "version": "0.30.0",
+    "build": 165,
+    "date": "2026-12-29",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Performance",
+        "text": "3D-Spiele verringern unnötige Renderarbeit und nutzen passende Bildraten; Sounds werden priorisiert geladen."
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Hoch- und Querformat auf Handys und Tablets; Spielanzeigen und Eingaben wurden weiter verbessert."
+      },
+      {
+        "category": "Online",
+        "text": "Verständlichere Verbindungsanzeigen, gezieltere Wiederverbindung und Gast-Regelübersicht."
+      },
+      {
+        "category": "Spielregeln",
+        "text": "Einheitliche Best-of- und Punkteregeln, Code Knacker mit Zahlen, Tresor und Symbolen."
+      },
+      {
+        "category": "Gameplay",
+        "text": "Color Bomb ohne Munitionslimit, Schiffe versenken mit ruhigerer Kamera, flüssigeres Ping Pong und kurze Spielanleitungen."
+      }
+    ]
+  },
+  {
     "version": "0.29.17",
     "build": 164,
     "date": "2026-12-28",

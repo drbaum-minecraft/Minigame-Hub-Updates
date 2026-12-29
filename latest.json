@@ -1,7 +1,7 @@
 {
-  "versionCode": 164,
-  "versionName": "0.29.17",
-  "apkUrl": "https://github.com/drbaum-minecraft/Minigame-Hub-Updates/releases/download/v0.29.17/Minigames-Together-v0.29.17.apk",
-  "sha256": "b09e64433d6a67e287eecb54acb786c4188d2f6de78fcb680db25a73c4592a25",
-  "notes": "Ludo: neue Neon- und Elementals-3D-Modelle, automatische Kamera, bessere Sprung-, Treffer- und Siegesanimationen sowie passende Sounds. Weitere Verbesserungen an Oberflaeche und Spielablauf."
+  "versionCode": 165,
+  "versionName": "0.30.0",
+  "apkUrl": "https://github.com/drbaum-minecraft/Minigame-Hub-Updates/releases/download/v0.30.0/Minigames-Together-v0.30.0.apk",
+  "sha256": "ee42016fb2989ed73ec99daab0e8b66f261723277706b71702a0eea7f6248183",
+  "notes": "Performance-Update: schnellerer App-Start, weniger Renderarbeit, fluessigere Bedienung und bessere Ansichten auf Handys und Tablets. Online-Verbindungen, Spielregeln und mehrere Minigames verbessert."
 }
