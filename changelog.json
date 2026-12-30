@@ -1,5 +1,25 @@
 [
   {
+    "version": "0.30.3",
+    "build": 168,
+    "date": "2026-12-30",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Multiplayer: Neue separate Gruppenlobby (Beta) fuer Galgenmaennchen mit 3 bis 8 Spielern, Gruppencode und Bereitschaftsanzeige"
+      },
+      {
+        "category": "Online",
+        "text": "Online: Verbindungsaufbau und Hinweise bei Verbindungsproblemen ueberarbeitet"
+      },
+      {
+        "category": "Bugfixes",
+        "text": "Bugfixes: Wiederverbindung nach einem voruebergehenden Verbindungsabbruch und falsche Lobby-Codes korrigiert"
+      }
+    ]
+  },
+  {
     "version": "0.30.2",
     "build": 167,
     "date": "2026-12-30",

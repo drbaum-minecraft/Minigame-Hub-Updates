@@ -1,7 +1,7 @@
 {
-  "versionCode": 167,
-  "versionName": "0.30.2",
-  "apkUrl": "https://github.com/drbaum-minecraft/Minigame-Hub-Updates/releases/download/v0.30.2/Minigames-Together-v0.30.2.apk",
-  "sha256": "8e97007dc360096af873d159418308939b6650db8d0e2e7b4cf1854b7a197767",
-  "notes": "Verbesserte Navigation und Spielliste auf Handys und Tablets, neue Duelle, Geschenk-Animationen, Schiffe versenken und Ping Pong. Enthält den Diagnose-Fix aus 0.30.1."
+  "versionCode": 168,
+  "versionName": "0.30.3",
+  "apkUrl": "https://github.com/drbaum-minecraft/Minigame-Hub-Updates/releases/download/v0.30.3/Minigames-Together-v0.30.3.apk",
+  "sha256": "e0ce76b489bb264d9f74e9ae3e077696a2e0e247c8f6675c01830c3cddb47e33",
+  "notes": "Neue Gruppenlobby (Beta) fuer Galgenmaennchen mit 3 bis 8 Spielern, Gruppencode und Bereitschaft. Verbesserter Verbindungsaufbau, Wiederverbindung nach Unterbrechungen und klarere Hinweise bei falschen Lobby-Codes."
 }
