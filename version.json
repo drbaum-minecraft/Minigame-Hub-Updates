@@ -1,7 +1,7 @@
 {
-  "version": "0.30.3",
-  "apk_url": "https://github.com/drbaum-minecraft/Minigame-Hub-Updates/releases/download/v0.30.3/Minigames-Together-v0.30.3.apk",
-  "notes": "Neue Gruppenlobby (Beta) fuer Galgenmaennchen mit 3 bis 8 Spielern, Gruppencode und Bereitschaft. Verbesserter Verbindungsaufbau, Wiederverbindung nach Unterbrechungen und klarere Hinweise bei falschen Lobby-Codes.",
-  "versionCode": 168,
-  "sha256": "e0ce76b489bb264d9f74e9ae3e077696a2e0e247c8f6675c01830c3cddb47e33"
+  "versionCode": 169,
+  "version": "0.30.4",
+  "apk_url": "https://github.com/drbaum-minecraft/Minigame-Hub-Updates/releases/download/v0.30.4/Minigames-Together-v0.30.4.apk",
+  "sha256": "146407bb8b1f621232cbd7c6056948ecdf67c42c54ecf59d414fe453eeb84615",
+  "notes": "Kompakte Startseite und stabilere Online-Lobbys. Verbesserte Einladungen und Verbindungen fuer Ping Pong und Code Knacker."
 }

@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.30.4",
+    "build": 169,
+    "date": "2026-12-31",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Verbesserungen",
+        "text": "Startseite: Kompakter Kopfbereich mit Titel, Profil und Einladungen in einer Zeile"
+      },
+      {
+        "category": "Online",
+        "text": "Online: Verbindungsstabilitaet und Verhalten bei vollen Lobbys verbessert"
+      }
+    ]
+  },
+  {
     "version": "0.30.3",
     "build": 168,
     "date": "2026-12-30",
