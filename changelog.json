@@ -1,5 +1,33 @@
 [
   {
+    "version": "0.30.6",
+    "build": 171,
+    "date": "2027-01-01",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Bugfixes",
+        "text": "Online-Lobbys: Schnelle Lobbywechsel, Verlassen und erneutes Beitreten gegen konkurrierende Verbindungsereignisse abgesichert."
+      },
+      {
+        "category": "Online",
+        "text": "Verbindungsaufbau und Wiederverbindung optimiert; Mitspieler mit laufender Verbindung werden klarer angezeigt."
+      },
+      {
+        "category": "Online",
+        "text": "Einladungen mit individuellem Sendestatus und kompakter Vorschau; Mitspieler direkt am Profil nach Bestätigung entfernen."
+      },
+      {
+        "category": "Online",
+        "text": "Lobbydaten und Spielkompatibilität werden zuverlässig auch beim schnellen erneuten Verbinden synchronisiert."
+      },
+      {
+        "category": "Vier gewinnt",
+        "text": "Gemeinsame Spinnenanimation und Überraschung im Online-Spiel."
+      }
+    ]
+  },
+  {
     "version": "0.30.5",
     "build": 170,
     "date": "2026-12-31",

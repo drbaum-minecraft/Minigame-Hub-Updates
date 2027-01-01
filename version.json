@@ -1,7 +1,7 @@
 {
-  "versionCode": 170,
-  "version": "0.30.5",
-  "apk_url": "https://github.com/drbaum-minecraft/Minigame-Hub-Updates/releases/download/v0.30.5/Minigames-Together-v0.30.5.apk",
-  "sha256": "8cc9cc1d94e54f829ea34ca1148b6771259803ee86a814948acaf4af03451952",
-  "notes": "Online-Verbindungen, Einladungen und Update-Erkennung verbessert; Schutz des Spielfortschritts zwischen App-Versionen."
+  "versionCode": 171,
+  "version": "0.30.6",
+  "apk_url": "https://github.com/drbaum-minecraft/Minigame-Hub-Updates/releases/download/v0.30.6/Minigames-Together-v0.30.6.apk",
+  "sha256": "309deafd1a25a8f15413374369b9dcf84886b28120940fe12ad545a1851a366d",
+  "notes": "Stabilere Online-Lobbys, schnellerer Verbindungsaufbau, klarere Einladungen und Mitspielerstatus. Vier gewinnt: gemeinsame Spinnenanimation und Überraschung im Online-Spiel."
 }
