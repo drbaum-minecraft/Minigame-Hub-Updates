@@ -1,5 +1,25 @@
 [
   {
+    "version": "0.30.5",
+    "build": 170,
+    "date": "2026-12-31",
+    "internal": false,
+    "changes": [
+      {
+        "category": "Online",
+        "text": "Eigener Verbindungsdienst: Lobbybeitritt und Wiederverbindung neu abgesichert. Beide Spieler benötigen diese App-Version."
+      },
+      {
+        "category": "Bugfixes",
+        "text": "Einladungen: Annehmen und Ablehnen gegen doppelte Aktionen und Abstürze abgesichert."
+      },
+      {
+        "category": "Verbesserungen",
+        "text": "Updateabfrage: Unabhängiger zweiter Download-Informationsweg und verständlichere Fehlermeldungen."
+      }
+    ]
+  },
+  {
     "version": "0.30.4",
     "build": 169,
     "date": "2026-12-31",
